@@ -1,0 +1,132 @@
+{
+  "meta": {
+    "fileKey": "4MSRqRcqX6U7u7lcM1O8Q3",
+    "fileName": "Krowe Design System",
+    "syncedAt": "2026-12-28",
+    "syncedBy": "Figma MCP use_figma (read-only) — see design-qa/FIGMA_SYNC.md",
+    "nodes": {
+      "overview": "361:809",
+      "buildingBlocks": "259:347",
+      "guidelines": "259:333",
+      "color2": "54832:206",
+      "typography": "183:597",
+      "animations": "190:463",
+      "spaceElevation": "190:494",
+      "motifs": "399:1800",
+      "logos": "446:195",
+      "buttons": "190:176"
+    }
+  },
+  "variables": {
+    "Color": [
+      ["Primary/Default", "#f97316"],
+      ["Primary/Hover", "#ea580c"],
+      ["Primary/Soft", "#ffedd5"],
+      ["Primary/Accent", "#ff6a4d"],
+      ["Neutral/Foreground", "#1a1512"],
+      ["Neutral/Muted Foreground", "#68625e"],
+      ["Neutral/Faint Foreground", "#908b87"],
+      ["Neutral/Border Strong", "#d4d0cd"],
+      ["Neutral/Border", "#e7e4e1"],
+      ["Neutral/Border Soft", "#ebeae9"],
+      ["Neutral/Surface Sunken", "#f7f3ef"],
+      ["Neutral/Surface Subtle", "#fbf8f5"],
+      ["Neutral/Background", "#fdfbfa"],
+      ["Neutral/White", "#ffffff"],
+      ["Semantic/Success", "#15803d"],
+      ["Semantic/Warning", "#b45309"],
+      ["Semantic/Danger", "#b91c1c"],
+      ["Semantic/Success Light", "#e2f0e7"],
+      ["Semantic/Warning Light", "#faefe0"],
+      ["Semantic/Danger Light", "#faecea"],
+      ["Shadow Tint/Foreground Shadow Tint", "#2a1f1a1a"],
+      ["Shadow Tint/Primary Shadow Tint", "#f9731666"],
+      ["Design System Building Blocks/Card Background", "#fef5ed"],
+      ["Design System Building Blocks/Card Border", "#edcfb9"],
+      ["Card/Background/Green", "#f5fbf6"],
+      ["Card/Text/Blue", "#1269a8"],
+      ["Card/Background/Blue", "#f0f9ff"],
+      ["Data Visualization/Orange", "#f97316"],
+      ["Data Visualization/Blue", "#0ea5e9"],
+      ["Data Visualization/Purple", "#8b5cf6"],
+      ["Data Visualization/Green", "#10b981"]
+    ],
+    "Spacing": [["XS", 2], ["SM", 4], ["MD", 8], ["LG", 12], ["XL", 16], ["2XL", 24], ["3XL", 32], ["4XL", 48], ["5XL", 64], ["6XL", 96]],
+    "Radius": [["SM", 6], ["MD", 10], ["LG", 16], ["XL", 24], ["FULL", 9999]],
+    "Line Width": [["SM", 1], ["MD", 1.6]]
+  },
+  "textStyles": [
+    { "name": "Display/XL", "family": "Hanken Grotesk", "style": "Regular", "size": 80, "lineHeightPct": 110, "letterSpacingPct": -3 },
+    { "name": "Display/L", "family": "Hanken Grotesk", "style": "Regular", "size": 56, "lineHeightPct": 115, "letterSpacingPct": -2 },
+    { "name": "Display/M", "family": "Hanken Grotesk", "style": "Regular", "size": 36, "lineHeightPct": 125, "letterSpacingPct": -1.5 },
+    { "name": "Heading/H1", "family": "Geist", "style": "SemiBold", "size": 30, "lineHeightPct": 130, "letterSpacingPct": -1 },
+    { "name": "Heading/H2", "family": "Geist", "style": "SemiBold", "size": 24, "lineHeightPct": 135, "letterSpacingPct": -0.08 },
+    { "name": "Heading/H3", "family": "Geist", "style": "SemiBold", "size": 20, "lineHeightPct": 140, "letterSpacingPct": -0.05 },
+    { "name": "Heading/H4", "family": "Geist", "style": "SemiBold", "size": 16, "lineHeightPct": 160, "letterSpacingPct": 0 },
+    { "name": "Heading/H5", "family": "Geist", "style": "SemiBold", "size": 14, "lineHeightPct": 150, "letterSpacingPct": 0 },
+    { "name": "Body/L", "family": "Geist", "style": "Regular", "size": 18, "lineHeightPct": 160, "letterSpacingPct": 0 },
+    { "name": "Body/M", "family": "Geist", "style": "Regular", "size": 16, "lineHeightPct": 160, "letterSpacingPct": 0 },
+    { "name": "Body/S", "family": "Geist", "style": "Regular", "size": 14, "lineHeightPct": 150, "letterSpacingPct": 0 },
+    { "name": "Caption/Default", "family": "Geist", "style": "Regular", "size": 12, "lineHeightPct": 140, "letterSpacingPct": 2 },
+    { "name": "Caption/Bold", "family": "Geist", "style": "Bold", "size": 12, "lineHeightPct": 140, "letterSpacingPct": 2 },
+    { "name": "Caption/Italic", "family": "Geist", "style": "Italic", "size": 12, "lineHeightPct": 140, "letterSpacingPct": 2 },
+    { "name": "Caption/Uppercase", "family": "Geist", "style": "Medium", "size": 12, "lineHeightPct": 140, "letterSpacingPct": 8 },
+    { "name": "Mono/Body", "family": "Geist Mono", "style": "Regular", "size": 12, "lineHeightPct": 100, "letterSpacingPct": 0 }
+  ],
+  "effectStyles": {
+    "Shadow 1": "0 1px 3px 0 #2a1f1a1a, 0 1px 2px -1px #2a1f1a1a",
+    "Shadow 2": "0 4px 6px -1px #2a1f1a1a, 0 2px 4px -2px #2a1f1a1a",
+    "Shadow 3": "0 10px 15px -3px #2a1f1a1a, 0 4px 6px -4px #2a1f1a1a",
+    "Shadow 4": "0 8px 24px -8px #f9731666"
+  },
+  "motion": {
+    "durations": { "fast": "100ms", "normal": "200ms", "slow": "350ms", "slower": "500ms", "slowest": "850ms" },
+    "easing": "cubic-bezier(0.16, 1, 0.3, 1)"
+  },
+  "motifs": {
+    "sunriseGradient": "linear-gradient(135deg, #fff5f0 0%, ... #fef0e5 100%)",
+    "blueprintGridOpacity": "20-30%",
+    "emberGlyphSizes": [12, 16, 24, 48]
+  },
+  "components": {
+    "button": {
+      "radius": 9999,
+      "sizes": {
+        "small": { "height": 33, "paddingY": 6, "paddingX": 16, "fontSize": 14, "fontWeight": "SemiBold" },
+        "medium": { "height": 38, "paddingY": 6, "paddingX": 16, "fontSize": 16, "fontWeight": "SemiBold" },
+        "large": { "height": 48, "paddingY": 10, "paddingX": 24, "fontSize": 20, "fontWeight": "SemiBold" }
+      },
+      "variants": {
+        "primary": { "fill": "#f97316", "text": "#fbf8f5", "hoverFill": "#ea580c", "hoverShadow": "0 2px 10px 0 #f97316" },
+        "secondary": { "fill": "#fbf8f5", "text": "#1a1512", "border": "#e7e4e1" },
+        "ghost": { "fill": "transparent", "text": "#1a1512", "altText": "#68625e" },
+        "destructive": { "fill": "#b91c1c", "text": "#fbf8f5" }
+      },
+      "glow": "0 8px 24px -8px #f97316, 0 0 0 4px #f97316"
+    }
+  },
+  "color2": {
+    "status": "proposal",
+    "tokens": [
+      ["--color-surface-1", "#FDFBFA"], ["--color-surface-2", "#FBF8F5"], ["--color-surface-3", "#F7F3EF"],
+      ["--color-on-surface-1", "#908B87"], ["--color-on-surface-2", "#68625E"], ["--color-on-surface-3", "#1A1512"],
+      ["--color-surface-container-1", "#FFFFFF"], ["--color-surface-container-2", "#FBF8F5"], ["--color-surface-container-3", "#F7F3EF"],
+      ["--color-border-1", "#E7E4E1"], ["--color-border-2", "#D4D0CD"],
+      ["--color-accent-1", "#F97316"], ["--color-accent-2", "#E95000"], ["--color-accent-3", "#CB3000"],
+      ["--color-accent-container-1", "#F97316"], ["--color-accent-container-2", "#E95000"], ["--color-accent-container-3", "#CB3000"],
+      ["--color-border-accent-1", "#F97316"], ["--color-border-accent-2", "#E95000"], ["--color-on-accent-1", "#FFFFFF"],
+      ["--color-error-1", "#B91C1C"], ["--color-on-error-1", "#B91C1C"], ["--color-error-container-1", "#FAE4E1"], ["--color-error-container-2", "#F8CDC7"], ["--color-border-error-1", "#B91C1C"],
+      ["--color-warning-1", "#B45309"], ["--color-on-warning-1", "#B45309"], ["--color-warning-container-1", "#F6E8E0"], ["--color-border-warning-1", "#CA6728"],
+      ["--color-success-1", "#15803D"], ["--color-on-success-1", "#15803D"], ["--color-success-container-1", "#E2EEE4"], ["--color-border-success-1", "#15803D"],
+      ["--color-info-1", "#1D4ED8"], ["--color-on-info-1", "#1D4ED8"], ["--color-info-container-1", "#E0EAFD"], ["--color-border-info-1", "#1D4ED8"],
+      ["--color-disabled-1", "#908B87"], ["--color-on-disabled-1", "#908B87"], ["--color-disabled-container-1", "#F7F3EF"], ["--color-border-disabled-1", "#B1ADA9"],
+      ["--color-neutral-base-50", "#FDFBFA"], ["--color-neutral-base-100", "#FBF8F5"], ["--color-neutral-base-200", "#F7F3EF"], ["--color-neutral-base-300", "#E7E4E1"], ["--color-neutral-base-400", "#D4D0CD"], ["--color-neutral-base-500", "#B1ADA9"], ["--color-neutral-base-600", "#908B87"], ["--color-neutral-base-700", "#68625E"], ["--color-neutral-base-800", "#4C4743"], ["--color-neutral-base-900", "#322D29"], ["--color-neutral-base-950", "#1A1512"],
+      ["--color-brand-base-50", "#FDF3EE"], ["--color-brand-base-100", "#FDE7DD"], ["--color-brand-base-200", "#FFD5C0"], ["--color-brand-base-300", "#FFB895"], ["--color-brand-base-400", "#FD955D"], ["--color-brand-base-500", "#F97316"], ["--color-brand-base-600", "#E95000"], ["--color-brand-base-700", "#CB3000"], ["--color-brand-base-800", "#AB1D00"], ["--color-brand-base-900", "#901500"], ["--color-brand-base-950", "#540A00"],
+      ["--color-purple-base-50", "#F7F3FD"], ["--color-purple-base-100", "#EDE4F9"], ["--color-purple-base-200", "#DECEF6"], ["--color-purple-base-300", "#C9ACF0"], ["--color-purple-base-400", "#B183E7"], ["--color-purple-base-500", "#9C5CDE"], ["--color-purple-base-600", "#8C3CD4"], ["--color-purple-base-700", "#751CB9"], ["--color-purple-base-800", "#6411A1"], ["--color-purple-base-900", "#57118C"], ["--color-purple-base-950", "#38115A"],
+      ["--color-error-base-50", "#FDF3F1"], ["--color-error-base-100", "#FAE4E1"], ["--color-error-base-200", "#F8CDC7"], ["--color-error-base-300", "#F3ABA2"], ["--color-error-base-400", "#EA8276"], ["--color-error-base-500", "#DF5A4F"], ["--color-error-base-600", "#D33A33"], ["--color-error-base-700", "#B91C1C"], ["--color-error-base-800", "#9E0B10"], ["--color-error-base-900", "#87080C"], ["--color-error-base-950", "#530908"],
+      ["--color-warning-base-50", "#FBF4F0"], ["--color-warning-base-100", "#F6E8E0"], ["--color-warning-base-200", "#F2D5C7"], ["--color-warning-base-300", "#EABAA1"], ["--color-warning-base-400", "#DF9974"], ["--color-warning-base-500", "#D47C4A"], ["--color-warning-base-600", "#CA6728"], ["--color-warning-base-700", "#B45309"], ["--color-warning-base-800", "#964000"], ["--color-warning-base-900", "#7F3400"], ["--color-warning-base-950", "#481B00"],
+      ["--color-success-base-50", "#F2F7F3"], ["--color-success-base-100", "#E2EEE4"], ["--color-success-base-200", "#CBE2CE"], ["--color-success-base-300", "#A7CFAE"], ["--color-success-base-400", "#7CB888"], ["--color-success-base-500", "#53A468"], ["--color-success-base-600", "#339551"], ["--color-success-base-700", "#15803D"], ["--color-success-base-800", "#006A2E"], ["--color-success-base-900", "#005A26"], ["--color-success-base-950", "#033415"],
+      ["--color-info-base-50", "#F1F6FF"], ["--color-info-base-100", "#E0EAFD"], ["--color-info-base-200", "#C6D8FE"], ["--color-info-base-300", "#9FBEFE"], ["--color-info-base-400", "#729DFD"], ["--color-info-base-500", "#4B7FF9"], ["--color-info-base-600", "#3167F2"], ["--color-info-base-700", "#1D4ED8"], ["--color-info-base-800", "#143FBB"], ["--color-info-base-900", "#1036A1"], ["--color-info-base-950", "#0A2364"]
+    ]
+  }
+}

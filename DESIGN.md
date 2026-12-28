@@ -21,6 +21,7 @@
    - [Voice & Tone](#voice--tone)
    - [Accessibility](#accessibility)
    - [Corner Radius & Padding](#corner-radius--padding)
+   - [Automated Design Checks](#automated-design-checks)
 
 ---
 
@@ -734,3 +735,61 @@ Outer modal:    radius-xl (24px),  padding 24px
 ```
 
 When outer padding equals or exceeds the outer radius, inner elements may use their own standard radii freely. (all its branches too)
+
+---
+
+### Automated Design Checks
+
+Most of this document is checked automatically by `design-qa/`. Run it before finishing any UI work:
+
+```bash
+npm run design:check            # fails on NEW violations only (existing debt is baselined)
+npm run design:check -- --changed   # only files changed vs main, plus uncommitted ones
+npm run design:parity           # DESIGN.md ↔ app/globals.css ↔ Figma drift report (never fails)
+npm run design:report           # full markdown report → design-qa/out/report.md
+```
+
+**How it judges.** This document wins. Code is linted against the values written here. Where
+`app/globals.css` or the Figma file disagree with this document, `design:parity` lists the
+disagreement for a human to decide, and names which source is the outlier. The Color System 2.0
+proposal in Figma is reported (as migration readiness), never enforced.
+
+**Ratchet.** `design-qa/baseline.json` records the debt that existed when a rule was introduced.
+A check fails only when a count for a file goes up. After fixing violations, run
+`npm run design:baseline` to lock in the improvement. Never run it to absorb new violations.
+
+| Rule | Checks | Section |
+|---|---|---|
+| `color/off-palette` | hex/rgb/oklch literals and Tailwind default-palette classes (`text-neutral-500`) outside the palette | Colors |
+| `color/use-token` | a literal that equals a token's value | Colors |
+| `radius/use-token` | numeric radii, `rounded-[…]`, Tailwind-only radii (`rounded`, `rounded-2xl`) | Border Radius |
+| `space/use-token` | px padding/margin/gap literals, on or off the 4pt scale | Spacing Scale |
+| `shadow/use-token` | literal elevation shadows and Tailwind `shadow-sm/md/…` | Elevation |
+| `motion/easing` | any easing but the system curve, including Tailwind `transition-*` without it | Easing |
+| `motion/property` | transitions/keyframes on width, height, margin, top/left… | Animation |
+| `motion/reduced-motion` | a stylesheet that animates without a `prefers-reduced-motion` block | Accessibility → Motion |
+| `focus/typed-input` | rings, halos or orange focus on inputs, textareas, composers, search | Focus Ring |
+| `focus/hand-rolled-shell` | `:focus-within` shell plus an inner zeroing rule instead of `.krowe-field-shell` | Focus Ring |
+| `button/pill` | buttons that aren't `--radius-full` (a raw `<button>` at card radius counts as a clickable card) | Shape |
+| `button/variants` | variants outside Primary / Secondary / Ghost / Destructive | Variants |
+| `button/size` | button heights outside 32 / 40 / 48px | Sizes |
+| `type/font-family` | font families written out instead of the font tokens | Typography |
+| `token/unknown` | `var()` references to custom properties defined nowhere | — |
+| `a11y/icon-button-label` | icon-only buttons without `aria-label` | Focus & Keyboard |
+| `a11y/positive-tabindex` | `tabIndex` greater than 0 | Focus & Keyboard |
+| `copy/cta` | buttons labelled "Submit", "Click here", "Next" | Voice & Tone |
+
+**Exceptions.** Put a comment on the line above (or the same line), and give a reason:
+
+```css
+/* design-qa-ignore color/off-palette: GitHub's brand green, not a Krowe surface */
+```
+```tsx
+// design-qa-ignore copy/cta: step label inside the stepper, not the action button
+```
+
+An ignore without a reason is itself a violation (`meta/ignore-reason`).
+
+**Figma.** The Krowe Design System file is snapshotted into
+`design-qa/standards/figma-snapshot.json`. To refresh it, or to point at a new file, follow
+`design-qa/FIGMA_SYNC.md`.

@@ -1,0 +1,2495 @@
+{
+  "version": 1,
+  "note": "Existing design-system debt. `npm run design:check` fails only when a count here goes up. Regenerate with `npm run design:baseline` after fixing violations — never to hide new ones.",
+  "total": 3385,
+  "byRule": {
+    "a11y/icon-button-label": 11,
+    "button/pill": 48,
+    "button/size": 18,
+    "button/variants": 48,
+    "color/off-palette": 1039,
+    "color/use-token": 23,
+    "focus/typed-input": 28,
+    "motion/easing": 98,
+    "motion/property": 8,
+    "motion/reduced-motion": 2,
+    "radius/use-token": 155,
+    "shadow/use-token": 44,
+    "space/use-token": 1858,
+    "token/unknown": 4,
+    "type/font-family": 1
+  },
+  "counts": {
+    "app/b/engagements/[id]/page.tsx": {
+      "color/off-palette": {
+        "hover:text-neutral-900": 2,
+        "text-neutral-500": 2,
+        "text-neutral-700": 1
+      }
+    },
+    "app/b/github/page.tsx": {
+      "space/use-token": {
+        "gap: 14": 1,
+        "marginTop: 14": 1,
+        "marginTop: 6": 1,
+        "padding: \"16px 18px\"": 2
+      }
+    },
+    "app/b/projects/[id]/begin-engagement-dialog.tsx": {
+      "button/variants": {
+        "variant=\"outline\"": 2
+      },
+      "color/off-palette": {
+        "bg-amber-50": 1,
+        "text-amber-700": 1,
+        "text-neutral-400": 1,
+        "text-neutral-500": 5,
+        "text-neutral-700": 2,
+        "text-neutral-900": 1,
+        "text-red-600": 1
+      }
+    },
+    "app/b/projects/[id]/contract/new/page.tsx": {
+      "color/off-palette": {
+        "hover:text-neutral-900": 1,
+        "text-neutral-500": 2,
+        "text-neutral-900": 1
+      }
+    },
+    "app/b/projects/[id]/edit-project-dialog.tsx": {
+      "button/variants": {
+        "variant=\"outline\"": 1
+      },
+      "color/off-palette": {
+        "text-neutral-500": 1,
+        "text-neutral-900": 1,
+        "text-red-500": 1
+      }
+    },
+    "app/b/projects/[id]/page.tsx": {
+      "button/variants": {
+        "variant=\"outline\"": 3
+      }
+    },
+    "app/b/projects/[id]/project-sop.tsx": {
+      "color/off-palette": {
+        "border-neutral-200": 1,
+        "focus:ring-neutral-400": 1,
+        "text-neutral-400": 1
+      },
+      "color/use-token": {
+        "background: \"#fafafa\"": 1,
+        "border: \"1px solid #ededed\"": 1
+      },
+      "focus/typed-input": {
+        "focus:ring-1 focus:ring-neutral-400": 1
+      },
+      "radius/use-token": {
+        "borderRadius: 6": 1,
+        "rounded": 1
+      },
+      "space/use-token": {
+        "gap: 4": 1,
+        "marginBottom: 8": 1,
+        "marginTop: 8": 1,
+        "padding: \"10px 12px\"": 2
+      }
+    },
+    "app/b/projects/new/new-project-form.tsx": {
+      "button/pill": {
+        "rounded": 3
+      },
+      "button/variants": {
+        "variant=\"outline\"": 3
+      },
+      "color/off-palette": {
+        "bg-neutral-50": 2,
+        "border-neutral-100": 2,
+        "border-neutral-200": 4,
+        "focus:ring-neutral-400": 2,
+        "hover:bg-neutral-100": 3,
+        "hover:text-neutral-900": 3,
+        "text-neutral-400": 2,
+        "text-neutral-500": 5,
+        "text-neutral-700": 2,
+        "text-neutral-900": 2,
+        "text-red-500": 1
+      },
+      "focus/typed-input": {
+        "focus:ring-1 focus:ring-neutral-400": 2
+      },
+      "radius/use-token": {
+        "rounded": 4
+      }
+    },
+    "app/b/projects/new/page.tsx": {
+      "color/off-palette": {
+        "hover:text-neutral-900": 1,
+        "text-neutral-500": 2,
+        "text-neutral-900": 1
+      }
+    },
+    "app/b/settings/github/page.tsx": {
+      "space/use-token": {
+        "marginTop: \"10px\"": 1,
+        "padding: \"18px 16px\"": 2
+      }
+    },
+    "app/b/tasks/[id]/builder-task-actions.tsx": {
+      "button/variants": {
+        "variant=\"outline\"": 2
+      },
+      "color/off-palette": {
+        "border-neutral-200": 1,
+        "text-neutral-700": 5,
+        "text-neutral-900": 1,
+        "text-red-600": 1
+      },
+      "shadow/use-token": {
+        "shadow-sm": 1
+      }
+    },
+    "app/b/tasks/[id]/page.tsx": {
+      "color/off-palette": {
+        "border-neutral-100": 1,
+        "border-neutral-200": 1,
+        "hover:text-neutral-700": 1,
+        "text-neutral-400": 2,
+        "text-neutral-600": 1,
+        "text-neutral-900": 1
+      },
+      "shadow/use-token": {
+        "shadow-sm": 1
+      }
+    },
+    "app/error.tsx": {
+      "color/off-palette": {
+        "bg-neutral-50": 1,
+        "text-neutral-500": 1,
+        "text-neutral-700": 1,
+        "text-neutral-900": 1
+      }
+    },
+    "app/global-error.tsx": {
+      "button/pill": {
+        "borderRadius: 6": 1
+      },
+      "color/off-palette": {
+        "color: \"#737373\"": 1
+      },
+      "color/use-token": {
+        "background: \"#171717\"": 1,
+        "background: \"#fafafa\"": 1,
+        "color: \"#171717\"": 1
+      },
+      "space/use-token": {
+        "marginTop: 20": 1,
+        "marginTop: 8": 1,
+        "padding: \"0 16px\"": 1,
+        "padding: \"8px 16px\"": 2
+      },
+      "type/font-family": {
+        "fontFamily: \"system-ui, -apple-system, sans-serif\"": 1
+      }
+    },
+    "app/globals.css": {
+      "button/pill": {
+        "border-radius: 6px": 1,
+        "border-radius: var(--radius-md)": 8,
+        "border-radius: var(--radius-sm)": 3
+      },
+      "color/off-palette": {
+        "background: #1f2328": 1,
+        "background: #a6c34c": 1,
+        "background: color-mix(in srgb, #059669 10%, white)": 1,
+        "background: color-mix(in srgb, #059669 16%, white)": 1,
+        "background: color-mix(in srgb, #3b82f6 10%, white)": 1,
+        "background: color-mix(in srgb, #3b82f6 12%, white)": 2,
+        "background: color-mix(in srgb, #6366f1 10%, white)": 2,
+        "background: color-mix(in srgb, #8b5cf6 10%, white)": 1,
+        "background: linear-gradient(150deg, #57534e, #292524)": 1,
+        "border-color: color-mix(in srgb, #059669 20%, transparent)": 1,
+        "border-color: color-mix(in srgb, #6366f1 20%, transparent)": 1,
+        "border: 1px solid color-mix(in srgb, #000 8%, transparent)": 1,
+        "border: 1px solid color-mix(in srgb, #6366f1 20%, transparent)": 1,
+        "color: #047857": 1,
+        "color: #4338ca": 2,
+        "color: oklch(34% 0.012 60)": 1,
+        "color: oklch(42% 0.04 150)": 1,
+        "color: oklch(44% 0.03 250)": 1
+      },
+      "color/use-token": {
+        "background: #fef5ed": 1,
+        "background: linear-gradient( 90deg, oklch(96.5% 0.006 60) 25%, oklch(93% 0.006 60) 37%, oklch(96.5% 0.006 60) 63% )": 2,
+        "background: linear-gradient(150deg, #57534e, #292524)": 1,
+        "border-top: 1px solid oklch(92% 0.005 60)": 1,
+        "border: 1px solid #edcfb9": 1,
+        "color: #1d4ed8": 4,
+        "color: #6d28d9": 1,
+        "color: oklch(64% 0.008 60)": 1
+      },
+      "motion/easing": {
+        "animation: fade-in 120ms ease-out": 1,
+        "animation: fade-in 180ms ease-out": 2,
+        "animation: krowe-build-spin 1.2s linear infinite": 1,
+        "animation: krowe-nt-breathe 1.6s ease-in-out infinite": 1,
+        "animation: krowe-nt-fade 220ms ease both": 1,
+        "animation: krowe-skeleton-shimmer 1.4s ease-in-out infinite": 1,
+        "animation: krowe-spin 0.7s linear infinite": 1,
+        "animation: pp-spin 0.9s linear infinite": 1,
+        "animation: prd-spin 900ms linear infinite": 1,
+        "animation: status-pulse 2.2s ease-out infinite": 1,
+        "transition: background 140ms, color 140ms": 1,
+        "transition: background var(--duration-fast) ease, color var(--duration-fast) ease": 1,
+        "transition: border-color 150ms, box-shadow 150ms": 2,
+        "transition: color 150ms": 3,
+        "transition: color 160ms": 1,
+        "transition: color 160ms, background 160ms": 1,
+        "transition: color var(--duration-fast) ease": 1,
+        "transition: opacity 150ms var(--ease-out-smooth), background 150ms, color 150ms": 1,
+        "transition: opacity 160ms": 1,
+        "transition: transform 200ms var(--ease-out-smooth), color 160ms": 2
+      },
+      "motion/property": {
+        "left: -45%": 1,
+        "left: 130%": 1,
+        "transition: width 300ms var(--ease-out-smooth)": 1,
+        "transition: width 500ms var(--ease-out-smooth)": 1,
+        "transition: width var(--duration-normal) var(--ease-out-smooth)": 2,
+        "transition: width var(--duration-slow) var(--ease-out-smooth)": 2
+      },
+      "radius/use-token": {
+        "border-bottom-left-radius: 4px": 1,
+        "border-radius: 0 3px 3px 0": 2,
+        "border-radius: 10px": 1,
+        "border-radius: 13px": 1,
+        "border-radius: 14px": 2,
+        "border-radius: 1px": 1,
+        "border-radius: 2px": 1,
+        "border-radius: 2px 2px 0 0": 1,
+        "border-radius: 3px": 1,
+        "border-radius: 4px": 1,
+        "border-radius: 5px": 3,
+        "border-radius: 6px": 6,
+        "border-radius: 999px": 44,
+        "border-top-left-radius: 4px": 1
+      },
+      "shadow/use-token": {
+        "box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.12), var(--shadow-3), 0 6px 20px -8px color-mix(in srgb, var(--primary) 40%, transparent)": 1
+      },
+      "space/use-token": {
+        "column-gap: 16px": 1,
+        "gap: 1.5px": 1,
+        "gap: 10px": 36,
+        "gap: 11px": 12,
+        "gap: 12px": 38,
+        "gap: 13px": 10,
+        "gap: 14px": 18,
+        "gap: 15px": 2,
+        "gap: 16px": 17,
+        "gap: 17px": 1,
+        "gap: 18px": 4,
+        "gap: 1px 22px": 1,
+        "gap: 20px": 3,
+        "gap: 22px": 1,
+        "gap: 24px": 1,
+        "gap: 26px": 6,
+        "gap: 28px": 1,
+        "gap: 2px": 10,
+        "gap: 34px": 1,
+        "gap: 3px": 3,
+        "gap: 4px": 28,
+        "gap: 5px": 23,
+        "gap: 6px": 77,
+        "gap: 7px": 39,
+        "gap: 8px": 101,
+        "gap: 8px 14px": 2,
+        "gap: 9px": 22,
+        "margin-bottom: 10px": 2,
+        "margin-bottom: 12px": 4,
+        "margin-bottom: 13px": 1,
+        "margin-bottom: 14px": 2,
+        "margin-bottom: 16px": 6,
+        "margin-bottom: 18px": 2,
+        "margin-bottom: 22px": 1,
+        "margin-bottom: 26px": 1,
+        "margin-bottom: 2px": 1,
+        "margin-bottom: 4px": 3,
+        "margin-bottom: 6px": 1,
+        "margin-bottom: 7px": 1,
+        "margin-bottom: 8px": 3,
+        "margin-left: -5px": 1,
+        "margin-left: -6px": 1,
+        "margin-left: -7px": 1,
+        "margin-left: -9px": 1,
+        "margin-left: 4px": 2,
+        "margin-left: 6px": 4,
+        "margin-left: 8px": 3,
+        "margin-right: 4px": 2,
+        "margin-top: -2px": 1,
+        "margin-top: -3px": 1,
+        "margin-top: -4px": 1,
+        "margin-top: 10px": 6,
+        "margin-top: 11px": 6,
+        "margin-top: 12px": 10,
+        "margin-top: 13px": 3,
+        "margin-top: 14px": 5,
+        "margin-top: 15px": 2,
+        "margin-top: 16px": 3,
+        "margin-top: 18px": 3,
+        "margin-top: 2.5px": 1,
+        "margin-top: 20px": 1,
+        "margin-top: 22px": 2,
+        "margin-top: 24px": 1,
+        "margin-top: 26px": 3,
+        "margin-top: 28px": 1,
+        "margin-top: 2px": 8,
+        "margin-top: 30px": 1,
+        "margin-top: 36px": 1,
+        "margin-top: 38px": 3,
+        "margin-top: 3px": 8,
+        "margin-top: 40px": 1,
+        "margin-top: 4px": 14,
+        "margin-top: 5px": 2,
+        "margin-top: 6px": 6,
+        "margin-top: 7px": 7,
+        "margin-top: 8px": 8,
+        "margin-top: 9px": 3,
+        "margin: -3px -5px": 2,
+        "margin: -6px -9px": 2,
+        "margin: -8px": 1,
+        "margin: 0 -10px": 2,
+        "margin: 0 -12px": 1,
+        "margin: 0 0 12px": 3,
+        "margin: 0 0 18px": 1,
+        "margin: 0 0 9px": 1,
+        "margin: 0 2px": 1,
+        "margin: 0 5px": 1,
+        "margin: 0 6px 0 4px": 2,
+        "margin: 0 8px": 1,
+        "margin: 0 auto 16px": 1,
+        "margin: 10px 0 0": 1,
+        "margin: 12px 0": 2,
+        "margin: 13px 0 2px 31px": 3,
+        "margin: 14px 0 0": 1,
+        "margin: 16px 0 4px": 2,
+        "margin: 16px 2px 9px": 3,
+        "margin: 18px auto 4px": 2,
+        "margin: 20px 0": 1,
+        "margin: 24px 0 10px": 2,
+        "margin: 2px 0 0": 1,
+        "margin: 2px 0 10px": 2,
+        "margin: 4px 0": 1,
+        "margin: 4px 6px": 2,
+        "margin: 5px 0 0": 1,
+        "margin: 7px 0 0": 1,
+        "margin: 7px 0 0 31px": 2,
+        "margin: 8px 0 0": 4,
+        "margin: 8px 0 0 31px": 2,
+        "padding-bottom: 12px": 1,
+        "padding-bottom: 14px": 2,
+        "padding-bottom: 20px": 1,
+        "padding-bottom: 4px": 1,
+        "padding-bottom: 6px": 2,
+        "padding-left: 12px": 1,
+        "padding-left: 14px": 1,
+        "padding-left: 15px": 1,
+        "padding-left: 16px": 1,
+        "padding-left: 17px": 2,
+        "padding-left: 19px": 1,
+        "padding-left: 22px": 1,
+        "padding-left: 24px": 1,
+        "padding-left: 26px": 1,
+        "padding-left: 29px": 1,
+        "padding-left: 31px": 1,
+        "padding-left: 32px": 1,
+        "padding-left: 3px": 1,
+        "padding-left: 40px": 1,
+        "padding-left: 44px": 2,
+        "padding-left: 62px": 1,
+        "padding-left: 64px": 1,
+        "padding-right: 14px": 1,
+        "padding-right: 24px": 1,
+        "padding-right: 2px": 1,
+        "padding-right: 32px": 1,
+        "padding-right: 36px": 2,
+        "padding-right: 4px": 1,
+        "padding-right: 56px": 1,
+        "padding-right: 88px": 1,
+        "padding-top: 12px": 1,
+        "padding-top: 13px": 1,
+        "padding-top: 16px": 2,
+        "padding-top: 18px": 1,
+        "padding-top: 20px": 1,
+        "padding-top: 3px": 1,
+        "padding-top: 4px": 2,
+        "padding-top: 6px": 1,
+        "padding-top: 8px": 2,
+        "padding-top: 9px": 2,
+        "padding: 0 0 0 11px": 1,
+        "padding: 0 0 0 20px": 1,
+        "padding: 0 0 12px": 1,
+        "padding: 0 0 4px": 1,
+        "padding: 0 10px": 2,
+        "padding: 0 11px": 1,
+        "padding: 0 12px": 8,
+        "padding: 0 13px": 8,
+        "padding: 0 14px": 7,
+        "padding: 0 14px 0 var(--sheet-pad)": 1,
+        "padding: 0 14px 11px 14px": 4,
+        "padding: 0 15px": 2,
+        "padding: 0 16px": 6,
+        "padding: 0 16px 0 14px": 2,
+        "padding: 0 17px": 1,
+        "padding: 0 18px": 3,
+        "padding: 0 20px": 1,
+        "padding: 0 22px": 1,
+        "padding: 0 25px 0 11px": 2,
+        "padding: 0 26px 8px": 2,
+        "padding: 0 28px": 1,
+        "padding: 0 2px": 1,
+        "padding: 0 38px 0 14px": 2,
+        "padding: 0 40px 0 64px": 2,
+        "padding: 0 5px": 1,
+        "padding: 0 6px": 2,
+        "padding: 0 7px": 1,
+        "padding: 0 8px 0 16px": 2,
+        "padding: 0 9px": 1,
+        "padding: 0 var(--sheet-pad) 12px": 1,
+        "padding: 10px 0 0": 1,
+        "padding: 10px 12px": 22,
+        "padding: 10px 12px 10px": 2,
+        "padding: 10px 13px": 2,
+        "padding: 10px 16px": 2,
+        "padding: 11px 12px": 4,
+        "padding: 11px 13px": 6,
+        "padding: 11px 13px 11px 16px": 3,
+        "padding: 11px 13px 12px": 3,
+        "padding: 11px 14px": 4,
+        "padding: 11px 14px 13px": 3,
+        "padding: 11px 28px": 2,
+        "padding: 12px": 1,
+        "padding: 12px 10px": 2,
+        "padding: 12px 14px": 14,
+        "padding: 12px 14px 12px 18px": 3,
+        "padding: 12px 16px": 2,
+        "padding: 12px 22px": 2,
+        "padding: 12px 4px 8px": 3,
+        "padding: 13px 14px": 2,
+        "padding: 13px 14px 12px": 3,
+        "padding: 13px 15px": 2,
+        "padding: 13px 15px 14px": 3,
+        "padding: 13px 15px 14px 18px": 4,
+        "padding: 13px 16px": 2,
+        "padding: 13px 16px 13px 17px": 3,
+        "padding: 14px": 1,
+        "padding: 14px 10px 16px": 3,
+        "padding: 14px 12px 16px": 3,
+        "padding: 14px 16px": 28,
+        "padding: 14px 16px 16px": 2,
+        "padding: 14px 22px": 2,
+        "padding: 14px 24px": 2,
+        "padding: 14px var(--sheet-pad, 24px)": 1,
+        "padding: 15px": 2,
+        "padding: 15px 17px": 2,
+        "padding: 15px 17px 14px 19px": 4,
+        "padding: 15px 18px": 2,
+        "padding: 15px 24px": 2,
+        "padding: 16px": 2,
+        "padding: 16px 0": 3,
+        "padding: 16px 16px 13px 20px": 3,
+        "padding: 16px 18px": 4,
+        "padding: 16px 20px 18px": 3,
+        "padding: 16px 22px 18px": 3,
+        "padding: 16px 26px 26px": 2,
+        "padding: 16px 48px 26px": 3,
+        "padding: 17px 20px 17px 17px": 2,
+        "padding: 18px": 2,
+        "padding: 18px 0 14px": 2,
+        "padding: 18px 0 6px": 2,
+        "padding: 18px 16px": 2,
+        "padding: 18px 18px 14px": 2,
+        "padding: 18px 20px 15px 24px": 4,
+        "padding: 18px 20px 20px": 2,
+        "padding: 18px 22px": 2,
+        "padding: 18px 24px 22px": 3,
+        "padding: 1px 5px": 1,
+        "padding: 1px 6px": 3,
+        "padding: 1px 7px": 4,
+        "padding: 1px 8px": 1,
+        "padding: 2.5px 7px": 4,
+        "padding: 2.5px 9px": 2,
+        "padding: 20px 16px": 2,
+        "padding: 20px 22px 16px": 6,
+        "padding: 20px 24px 22px": 3,
+        "padding: 22px 0 4px 8px": 3,
+        "padding: 22px 14px": 2,
+        "padding: 22px 24px": 2,
+        "padding: 22px 24px 16px": 3,
+        "padding: 22px 26px": 2,
+        "padding: 22px 30px 40px 48px": 4,
+        "padding: 22px 32px 18px": 3,
+        "padding: 22px 32px 32px": 2,
+        "padding: 22px 48px 40px": 3,
+        "padding: 24px 26px": 2,
+        "padding: 24px 48px 0": 2,
+        "padding: 26px 20px": 2,
+        "padding: 26px 30px 0 48px": 3,
+        "padding: 26px 56px 0": 2,
+        "padding: 26px var(--sheet-pad) 34px": 2,
+        "padding: 28px 12px": 2,
+        "padding: 28px 16px": 4,
+        "padding: 28px 18px 80px": 3,
+        "padding: 28px 28px 96px": 2,
+        "padding: 28px var(--ss-gutter) var(--spacing-6xl)": 1,
+        "padding: 2px": 4,
+        "padding: 2px 0": 1,
+        "padding: 2px 4px": 8,
+        "padding: 2px 6px": 6,
+        "padding: 2px 7px": 10,
+        "padding: 2px 8px": 8,
+        "padding: 2px 8px 2px 6px": 6,
+        "padding: 2px 9px": 6,
+        "padding: 2px 9px 2px 6px": 3,
+        "padding: 2px 9px 2px 8px": 3,
+        "padding: 30px 16px": 2,
+        "padding: 32px 24px": 2,
+        "padding: 32px 56px 48px": 3,
+        "padding: 3px 10px": 8,
+        "padding: 3px 12px": 2,
+        "padding: 3px 5px": 2,
+        "padding: 3px 6px": 6,
+        "padding: 3px 7px": 2,
+        "padding: 3px 8px": 6,
+        "padding: 3px 9px": 8,
+        "padding: 40px": 1,
+        "padding: 40px 20px": 2,
+        "padding: 40px 24px": 2,
+        "padding: 40px 32px 96px": 3,
+        "padding: 4px": 2,
+        "padding: 4px 0": 3,
+        "padding: 4px 10px": 14,
+        "padding: 4px 11px": 6,
+        "padding: 4px 12px": 6,
+        "padding: 4px 14px 16px": 3,
+        "padding: 4px 8px": 4,
+        "padding: 4px 9px": 8,
+        "padding: 56px 0": 1,
+        "padding: 56px 24px": 4,
+        "padding: 5px 10px": 6,
+        "padding: 5px 11px": 4,
+        "padding: 5px 12px": 8,
+        "padding: 5px 4px": 2,
+        "padding: 5px 7px": 2,
+        "padding: 5px 8px": 2,
+        "padding: 5px 9px": 4,
+        "padding: 6px": 3,
+        "padding: 6px 0": 1,
+        "padding: 6px 10px": 4,
+        "padding: 6px 11px": 2,
+        "padding: 6px 11px 6px 9px": 3,
+        "padding: 6px 12px": 2,
+        "padding: 6px 13px": 2,
+        "padding: 6px 2px": 2,
+        "padding: 6px 4px": 2,
+        "padding: 6px 9px": 2,
+        "padding: 7px": 1,
+        "padding: 7px 0": 1,
+        "padding: 7px 10px": 2,
+        "padding: 7px 12px": 2,
+        "padding: 7px 13px": 2,
+        "padding: 7px 14px": 2,
+        "padding: 7px 8px 7px 16px": 3,
+        "padding: 80px 0": 1,
+        "padding: 8px": 1,
+        "padding: 8px 0": 1,
+        "padding: 8px 10px": 2,
+        "padding: 8px 10px 0": 2,
+        "padding: 8px 10px 4px": 3,
+        "padding: 8px 12px 0": 2,
+        "padding: 8px 13px": 2,
+        "padding: 8px 14px": 2,
+        "padding: 8px 16px": 4,
+        "padding: 8px 8px 8px 0": 1,
+        "padding: 9px 10px": 2,
+        "padding: 9px 11px": 6,
+        "padding: 9px 12px 8px 14px": 8,
+        "padding: 9px 13px": 4,
+        "padding: 9px 13px 9px 17px": 3,
+        "padding: 9px 32px 9px 12px": 3,
+        "padding: 9px 4px": 2,
+        "row-gap: 10px": 1,
+        "row-gap: 11px": 1
+      }
+    },
+    "app/login/login-form.tsx": {
+      "button/size": {
+        "h-[46px]": 2
+      },
+      "motion/easing": {
+        "transition-colors": 1,
+        "transition-opacity": 4
+      }
+    },
+    "app/login/page.tsx": {
+      "space/use-token": {
+        "-mr-[70px]": 1
+      }
+    },
+    "app/login/portal-preview.tsx": {
+      "radius/use-token": {
+        "borderRadius: 2": 1
+      },
+      "space/use-token": {
+        "gap: 12": 1,
+        "gap: 2": 1,
+        "gap: 6": 4,
+        "gap: 7": 2,
+        "gap: 8": 3,
+        "gap: 9": 3,
+        "marginBottom: 5": 1,
+        "marginTop: 14": 1,
+        "marginTop: 2": 1,
+        "marginTop: 4": 1,
+        "padding: \"0 2px\"": 1,
+        "padding: \"0 9px\"": 1,
+        "padding: \"10px 4px 0\"": 2,
+        "padding: \"16px 12px 12px\"": 2,
+        "padding: \"16px 18px\"": 2,
+        "padding: \"16px 20px 13px\"": 3,
+        "padding: \"2px 6px 16px\"": 3,
+        "padding: \"9px 10px\"": 2,
+        "paddingLeft: 13": 1
+      }
+    },
+    "app/not-found.tsx": {
+      "color/off-palette": {
+        "bg-neutral-50": 1,
+        "text-neutral-500": 1,
+        "text-neutral-700": 1,
+        "text-neutral-900": 1
+      }
+    },
+    "app/o/engagement/page.tsx": {
+      "color/off-palette": {
+        "border-neutral-200": 1,
+        "text-neutral-500": 2,
+        "text-neutral-900": 1
+      },
+      "shadow/use-token": {
+        "shadow-sm": 1
+      }
+    },
+    "app/o/project/page.tsx": {
+      "space/use-token": {
+        "gap: 20": 2,
+        "gap: 6": 1,
+        "paddingTop: 4": 1
+      }
+    },
+    "app/o/tasks/[id]/operator-task-actions.tsx": {
+      "button/pill": {
+        "rounded-md": 1
+      },
+      "color/off-palette": {
+        "bg-green-600": 1,
+        "hover:bg-green-700": 1,
+        "text-neutral-700": 1,
+        "text-red-600": 1
+      }
+    },
+    "app/o/tasks/[id]/page.tsx": {
+      "color/off-palette": {
+        "bg-neutral-50": 1,
+        "border-neutral-100": 1,
+        "border-neutral-200": 1,
+        "hover:text-neutral-700": 1,
+        "text-neutral-400": 2,
+        "text-neutral-600": 1,
+        "text-neutral-900": 1
+      },
+      "shadow/use-token": {
+        "shadow-sm": 1
+      }
+    },
+    "app/onboarding/onboarding-form.tsx": {
+      "space/use-token": {
+        "gap: 22": 1
+      }
+    },
+    "app/onboarding/steps.tsx": {
+      "button/pill": {
+        "borderRadius: \"var(--radius-md)\"": 1
+      },
+      "space/use-token": {
+        "gap: 10": 2,
+        "gap: 11": 1,
+        "gap: 12": 2,
+        "gap: 14": 1,
+        "gap: 16": 1,
+        "gap: 20": 2,
+        "gap: 22": 1,
+        "gap: 7": 2,
+        "gap: 8": 1,
+        "gap: 9": 1,
+        "marginBottom: 8": 1,
+        "marginTop: 3": 1,
+        "marginTop: 4": 1,
+        "marginTop: 8": 2,
+        "padding: \"0 13px\"": 1,
+        "padding: \"0 16px\"": 1,
+        "padding: \"14px 10px\"": 2,
+        "padding: \"15px 18px\"": 2
+      }
+    },
+    "app/onboarding/wizard-shell.tsx": {
+      "space/use-token": {
+        "gap: 10": 1,
+        "gap: 11": 1,
+        "gap: 16": 1,
+        "gap: 3": 1,
+        "gap: 5": 1,
+        "gap: 6": 1,
+        "gap: 8": 2,
+        "gap: 9": 3,
+        "margin: \"12px 0 0\"": 3,
+        "marginBottom: 14": 1,
+        "marginBottom: 22": 1,
+        "marginBottom: 26": 1,
+        "marginBottom: 5": 2,
+        "marginTop: 12": 1,
+        "marginTop: 26": 1,
+        "marginTop: 3": 1,
+        "marginTop: 30": 1,
+        "padding: \"18px 20px\"": 2,
+        "padding: \"6px 2px\"": 2,
+        "padding: \"7px 2px\"": 2,
+        "padding: 24": 1
+      }
+    },
+    "app/onboarding/wizard-stages.tsx": {
+      "space/use-token": {
+        "gap: 10": 3,
+        "gap: 11": 2,
+        "gap: 12": 3,
+        "gap: 13": 1,
+        "gap: 14": 1,
+        "gap: 5": 1,
+        "gap: 8": 2,
+        "marginBottom: 16": 2,
+        "marginBottom: 3": 1,
+        "marginBottom: 4": 1,
+        "marginTop: 2": 1,
+        "padding: \"11px 13px\"": 2,
+        "padding: \"12px 14px\"": 2,
+        "padding: \"13px 16px\"": 2,
+        "padding: \"2px 8px\"": 2,
+        "padding: \"3px 9px\"": 2,
+        "padding: 18": 1
+      }
+    },
+    "app/reset-password/page.tsx": {
+      "motion/easing": {
+        "transition-opacity": 1
+      }
+    },
+    "app/reset-password/reset-password-form.tsx": {
+      "button/size": {
+        "h-[46px]": 1
+      },
+      "motion/easing": {
+        "transition-colors": 1
+      }
+    },
+    "components/approval-deliverable-dialog.tsx": {
+      "a11y/icon-button-label": {
+        "<button type=\"button\" onClick={() => removeStaged(idx)} disabled={isPending} className=\"rounded p-0.5 text-neutral-400 hover:text-red-500 transition-colors\" >": 1
+      },
+      "button/pill": {
+        "rounded": 1
+      },
+      "button/variants": {
+        "variant=\"outline\"": 1
+      },
+      "color/off-palette": {
+        "bg-neutral-50": 1,
+        "border-neutral-100": 1,
+        "border-neutral-200": 2,
+        "focus:ring-neutral-900": 1,
+        "hover:border-neutral-300": 1,
+        "hover:text-neutral-600": 2,
+        "hover:text-neutral-700": 1,
+        "hover:text-red-500": 1,
+        "placeholder:text-neutral-400": 1,
+        "text-neutral-400": 6,
+        "text-neutral-500": 3,
+        "text-neutral-600": 1,
+        "text-neutral-700": 2
+      },
+      "focus/typed-input": {
+        "focus:ring-2 focus:ring-neutral-900 focus:ring-offset-1": 1
+      },
+      "motion/easing": {
+        "transition-colors": 4
+      }
+    },
+    "components/builder-profile/coding-tools-editor.tsx": {
+      "button/variants": {
+        "variant=\"outline\"": 2
+      }
+    },
+    "components/builder-profile/company-suggest-input.tsx": {
+      "color/off-palette": {
+        "bg-neutral-100": 1,
+        "border-neutral-200": 1,
+        "text-neutral-400": 1,
+        "text-neutral-800": 1
+      },
+      "shadow/use-token": {
+        "shadow-md": 1
+      }
+    },
+    "components/builder-profile/experience-editor.tsx": {
+      "color/off-palette": {
+        "border-neutral-200": 1,
+        "focus:border-neutral-400": 1,
+        "text-neutral-900": 1
+      }
+    },
+    "components/builder-profile/manual-project-form.tsx": {
+      "color/off-palette": {
+        "border-neutral-200": 1,
+        "focus:border-neutral-400": 1,
+        "text-neutral-500": 1,
+        "text-neutral-900": 1
+      }
+    },
+    "components/builder-profile/public-profile-view.tsx": {
+      "button/pill": {
+        "rounded-md": 1
+      },
+      "color/off-palette": {
+        "bg-neutral-100": 1,
+        "bg-neutral-50": 3,
+        "bg-neutral-50/50": 1,
+        "border-neutral-100": 2,
+        "border-neutral-200": 13,
+        "border-neutral-300": 1,
+        "hover:bg-neutral-50": 4,
+        "hover:border-neutral-300": 1,
+        "hover:border-neutral-400": 1,
+        "hover:text-neutral-900": 2,
+        "text-green-700": 1,
+        "text-neutral-400": 4,
+        "text-neutral-500": 7,
+        "text-neutral-600": 1,
+        "text-neutral-700": 7,
+        "text-neutral-900": 10
+      },
+      "shadow/use-token": {
+        "shadow-sm": 6
+      },
+      "space/use-token": {
+        "pl-[7px]": 2
+      }
+    },
+    "components/builder-profile/repo-picker-dialog.tsx": {
+      "button/variants": {
+        "variant=\"outline\"": 1
+      },
+      "color/off-palette": {
+        "bg-amber-50": 1,
+        "hover:bg-neutral-50": 1,
+        "text-amber-800": 1,
+        "text-neutral-400": 3,
+        "text-neutral-500": 2,
+        "text-neutral-900": 1,
+        "text-red-600": 1
+      }
+    },
+    "components/builder-profile/suggest-input.tsx": {
+      "color/off-palette": {
+        "bg-neutral-100": 1,
+        "border-neutral-200": 1,
+        "text-neutral-800": 1
+      },
+      "shadow/use-token": {
+        "shadow-md": 1
+      }
+    },
+    "components/builder-profile/tech-badge.tsx": {
+      "color/off-palette": {
+        "bg-neutral-100": 1,
+        "text-neutral-600": 1
+      }
+    },
+    "components/builder-profile/verified-badge.tsx": {
+      "color/off-palette": {
+        "bg-green-50": 1,
+        "text-green-700": 1
+      }
+    },
+    "components/contract/contract-dashboard.tsx": {
+      "button/pill": {
+        "rounded": 1
+      },
+      "button/size": {
+        "h-7": 1
+      },
+      "color/off-palette": {
+        "bg-neutral-50": 1,
+        "border-neutral-200": 6,
+        "focus:ring-neutral-400": 4,
+        "hover:bg-neutral-100": 1,
+        "hover:text-neutral-900": 1,
+        "hover:text-red-500": 1,
+        "text-neutral-400": 2,
+        "text-neutral-500": 4,
+        "text-neutral-700": 1,
+        "text-neutral-800": 1
+      },
+      "focus/typed-input": {
+        "focus:ring-1 focus:ring-neutral-400": 4
+      },
+      "radius/use-token": {
+        "rounded": 5
+      }
+    },
+    "components/contract/new-contract-form.tsx": {
+      "color/off-palette": {
+        "accent-neutral-700": 2,
+        "bg-neutral-50": 2,
+        "border-neutral-100": 2,
+        "border-neutral-200": 4,
+        "border-neutral-300": 1,
+        "border-neutral-700": 2,
+        "focus:ring-neutral-400": 2,
+        "hover:border-neutral-300": 2,
+        "hover:text-neutral-700": 1,
+        "text-neutral-400": 3,
+        "text-neutral-500": 4,
+        "text-neutral-700": 1,
+        "text-neutral-900": 4,
+        "text-red-500": 1
+      },
+      "focus/typed-input": {
+        "focus:ring-1 focus:ring-neutral-400": 2
+      },
+      "motion/easing": {
+        "transition": 3
+      },
+      "radius/use-token": {
+        "rounded": 2
+      }
+    },
+    "components/create-invitation-dialog.tsx": {
+      "button/variants": {
+        "variant=\"outline\"": 2
+      },
+      "color/off-palette": {
+        "text-neutral-500": 2,
+        "text-red-600": 1
+      }
+    },
+    "components/dashboard/availability-card.tsx": {
+      "color/off-palette": {
+        "border-neutral-200": 1,
+        "text-neutral-500": 2,
+        "text-neutral-800": 1,
+        "text-neutral-900": 1
+      },
+      "shadow/use-token": {
+        "shadow-sm": 1
+      }
+    },
+    "components/dashboard/business-context-card.tsx": {
+      "button/variants": {
+        "variant=\"outline\"": 1
+      },
+      "color/off-palette": {
+        "border-neutral-200": 2,
+        "focus:ring-neutral-400": 1,
+        "text-neutral-400": 1,
+        "text-neutral-500": 2,
+        "text-neutral-700": 1,
+        "text-neutral-900": 2
+      },
+      "focus/typed-input": {
+        "focus:ring-1 focus:ring-neutral-400": 1
+      },
+      "radius/use-token": {
+        "rounded": 1
+      },
+      "shadow/use-token": {
+        "shadow-sm": 1
+      }
+    },
+    "components/dashboard/change-orders-card.tsx": {
+      "color/off-palette": {
+        "bg-neutral-50": 1,
+        "border-neutral-100": 1,
+        "border-neutral-200": 3,
+        "focus:ring-neutral-400": 1,
+        "text-emerald-700": 1,
+        "text-neutral-400": 1,
+        "text-neutral-500": 3,
+        "text-neutral-600": 2,
+        "text-neutral-700": 1,
+        "text-neutral-800": 1,
+        "text-neutral-900": 2
+      },
+      "focus/typed-input": {
+        "focus:ring-1 focus:ring-neutral-400": 1
+      },
+      "radius/use-token": {
+        "rounded": 1
+      },
+      "shadow/use-token": {
+        "shadow-sm": 1
+      }
+    },
+    "components/dashboard/deliverables-card.tsx": {
+      "color/off-palette": {
+        "border-neutral-100": 1,
+        "border-neutral-200": 1,
+        "hover:text-neutral-900": 1,
+        "text-neutral-400": 1,
+        "text-neutral-500": 2,
+        "text-neutral-600": 1,
+        "text-neutral-900": 2
+      },
+      "shadow/use-token": {
+        "shadow-sm": 1
+      }
+    },
+    "components/dashboard/financials-card.tsx": {
+      "color/off-palette": {
+        "bg-emerald-500": 1,
+        "bg-neutral-100": 1,
+        "bg-neutral-900": 1,
+        "border-neutral-100": 2,
+        "border-neutral-200": 1,
+        "text-neutral-400": 1,
+        "text-neutral-500": 4,
+        "text-neutral-600": 1,
+        "text-neutral-900": 3
+      },
+      "shadow/use-token": {
+        "shadow-sm": 1
+      }
+    },
+    "components/dashboard/infra-card.tsx": {
+      "color/off-palette": {
+        "bg-neutral-50": 1,
+        "border-neutral-100": 1,
+        "border-neutral-200": 4,
+        "focus:ring-neutral-400": 2,
+        "hover:text-neutral-700": 1,
+        "text-neutral-400": 4,
+        "text-neutral-500": 1,
+        "text-neutral-700": 1,
+        "text-neutral-800": 1,
+        "text-neutral-900": 1
+      },
+      "focus/typed-input": {
+        "focus:ring-1 focus:ring-neutral-400": 2
+      },
+      "radius/use-token": {
+        "rounded": 2
+      },
+      "shadow/use-token": {
+        "shadow-sm": 1
+      }
+    },
+    "components/dashboard/milestone-progress-card.tsx": {
+      "color/off-palette": {
+        "bg-emerald-500": 1,
+        "bg-neutral-100": 1,
+        "bg-neutral-900": 1,
+        "border-neutral-200": 1,
+        "text-neutral-500": 4,
+        "text-neutral-900": 2
+      },
+      "shadow/use-token": {
+        "shadow-sm": 1
+      }
+    },
+    "components/dashboard/operating-agreement-card.tsx": {
+      "color/off-palette": {
+        "bg-neutral-50": 1,
+        "border-neutral-100": 1,
+        "border-neutral-200": 1,
+        "text-neutral-400": 6,
+        "text-neutral-500": 3,
+        "text-neutral-700": 4,
+        "text-neutral-900": 1
+      },
+      "shadow/use-token": {
+        "shadow-sm": 1
+      }
+    },
+    "components/dashboard/priority-profile-card.tsx": {
+      "a11y/icon-button-label": {
+        "<button type=\"button\" onClick={() => move(i, -1)} disabled={i === 0 || isPending} className=\"text-neutral-400 hover:text-neutral-900 disabled:opacity-30\" >": 1,
+        "<button type=\"button\" onClick={() => move(i, 1)} disabled={i === order.length - 1 || isPending} className=\"text-neutral-400 hover:text-neutral-900 disabled:opac": 1
+      },
+      "button/variants": {
+        "variant=\"outline\"": 1
+      },
+      "color/off-palette": {
+        "bg-neutral-50": 1,
+        "border-neutral-200": 1,
+        "hover:text-neutral-900": 2,
+        "text-neutral-400": 3,
+        "text-neutral-500": 2,
+        "text-neutral-800": 1,
+        "text-neutral-900": 1
+      },
+      "radius/use-token": {
+        "rounded": 1
+      },
+      "shadow/use-token": {
+        "shadow-sm": 1
+      }
+    },
+    "components/dashboard/signed-quote-card.tsx": {
+      "color/off-palette": {
+        "border-neutral-100": 1,
+        "border-neutral-200": 1,
+        "hover:text-neutral-900": 3,
+        "text-neutral-400": 1,
+        "text-neutral-500": 5,
+        "text-neutral-700": 1,
+        "text-neutral-900": 3
+      },
+      "shadow/use-token": {
+        "shadow-sm": 1
+      }
+    },
+    "components/dashboard/task-stream-card.tsx": {
+      "color/off-palette": {
+        "bg-neutral-300": 1,
+        "border-neutral-200": 1,
+        "text-neutral-400": 3,
+        "text-neutral-500": 1,
+        "text-neutral-800": 1,
+        "text-neutral-900": 1
+      },
+      "shadow/use-token": {
+        "shadow-sm": 1
+      }
+    },
+    "components/delete-task-button.tsx": {
+      "button/variants": {
+        "variant=\"outline\"": 1
+      },
+      "color/off-palette": {
+        "hover:bg-red-50": 1,
+        "hover:text-red-600": 1,
+        "text-neutral-400": 1,
+        "text-red-600": 1
+      },
+      "motion/easing": {
+        "transition-colors": 1
+      }
+    },
+    "components/doc/builder-profile-drawer.tsx": {
+      "color/off-palette": {
+        "bg-neutral-100": 3,
+        "bg-neutral-200": 2,
+        "bg-neutral-50": 1,
+        "border-neutral-200": 3,
+        "text-neutral-500": 1
+      },
+      "radius/use-token": {
+        "rounded": 4
+      },
+      "shadow/use-token": {
+        "shadow-sm": 3
+      }
+    },
+    "components/doc/business-contact-card.tsx": {
+      "color/off-palette": {
+        "border-neutral-200": 1,
+        "border-neutral-300": 1,
+        "hover:bg-neutral-50": 1,
+        "hover:text-neutral-900": 4,
+        "text-neutral-500": 1,
+        "text-neutral-600": 4,
+        "text-neutral-700": 1,
+        "text-neutral-900": 1
+      },
+      "shadow/use-token": {
+        "shadow-sm": 1
+      }
+    },
+    "components/doc/doc-sign-panel.tsx": {
+      "button/variants": {
+        "variant=\"outline\"": 2
+      },
+      "color/off-palette": {
+        "bg-emerald-50": 1,
+        "bg-neutral-50": 1,
+        "border-emerald-200": 1,
+        "border-neutral-200": 5,
+        "focus:ring-neutral-400": 2,
+        "text-emerald-700": 1,
+        "text-emerald-900": 1,
+        "text-neutral-400": 1,
+        "text-neutral-500": 1,
+        "text-neutral-600": 2,
+        "text-neutral-700": 1,
+        "text-neutral-900": 8
+      },
+      "color/use-token": {
+        "bg-[#f97316]": 2,
+        "hover:bg-[#ea580c]": 2,
+        "text-[#f97316]": 1
+      },
+      "focus/typed-input": {
+        "focus:ring-1 focus:ring-neutral-400": 2
+      },
+      "radius/use-token": {
+        "rounded": 2
+      },
+      "shadow/use-token": {
+        "shadow-sm": 3
+      }
+    },
+    "components/doc/editor-primitives.tsx": {
+      "button/pill": {
+        "rounded": 1
+      },
+      "button/size": {
+        "h-7": 1
+      },
+      "button/variants": {
+        "variant=\"outline\"": 1
+      },
+      "color/off-palette": {
+        "border-neutral-200": 2,
+        "focus:ring-neutral-400": 2,
+        "hover:bg-neutral-100": 1,
+        "hover:text-neutral-900": 1,
+        "hover:text-red-500": 1,
+        "text-neutral-400": 1,
+        "text-neutral-500": 2,
+        "text-neutral-900": 1
+      },
+      "focus/typed-input": {
+        "focus:ring-1 focus:ring-neutral-400": 2
+      },
+      "radius/use-token": {
+        "rounded": 2
+      }
+    },
+    "components/doc/engagement-doc-row.tsx": {
+      "color/off-palette": {
+        "border-neutral-200": 1,
+        "hover:border-neutral-300": 1,
+        "text-neutral-500": 1,
+        "text-neutral-900": 1
+      },
+      "motion/easing": {
+        "transition-colors": 1
+      }
+    },
+    "components/doc/engagement-documents.tsx": {
+      "color/off-palette": {
+        "border-neutral-200": 2,
+        "hover:border-neutral-300": 1,
+        "text-neutral-400": 1,
+        "text-neutral-500": 1,
+        "text-neutral-900": 1
+      },
+      "motion/easing": {
+        "transition-colors": 1
+      }
+    },
+    "components/doc/new-doc-form.tsx": {
+      "color/off-palette": {
+        "border-neutral-100": 2,
+        "border-neutral-200": 2,
+        "focus:ring-neutral-400": 2,
+        "text-neutral-500": 1,
+        "text-neutral-900": 2,
+        "text-red-500": 1
+      },
+      "focus/typed-input": {
+        "focus:ring-1 focus:ring-neutral-400": 2
+      },
+      "radius/use-token": {
+        "rounded": 2
+      }
+    },
+    "components/doc/prepared-by.tsx": {
+      "color/off-palette": {
+        "bg-neutral-200": 1,
+        "border-neutral-200": 1,
+        "text-neutral-600": 1
+      }
+    },
+    "components/doc/share-link-controls.tsx": {
+      "color/off-palette": {
+        "text-neutral-500": 1
+      }
+    },
+    "components/done-deliverable-dialog.tsx": {
+      "a11y/icon-button-label": {
+        "<button type=\"button\" onClick={() => removeStaged(idx)} className=\"rounded p-0.5 text-neutral-400 hover:text-red-500 transition-colors\" >": 1
+      },
+      "button/pill": {
+        "rounded": 1
+      },
+      "button/variants": {
+        "variant=\"outline\"": 1
+      },
+      "color/off-palette": {
+        "bg-neutral-50": 1,
+        "border-neutral-100": 1,
+        "border-neutral-200": 2,
+        "focus:ring-neutral-900": 1,
+        "hover:border-neutral-300": 1,
+        "hover:text-neutral-600": 3,
+        "hover:text-neutral-700": 1,
+        "hover:text-red-500": 1,
+        "placeholder:text-neutral-400": 1,
+        "text-neutral-400": 7,
+        "text-neutral-500": 2,
+        "text-neutral-600": 1,
+        "text-neutral-700": 2
+      },
+      "focus/typed-input": {
+        "focus:ring-2 focus:ring-neutral-900 focus:ring-offset-1": 1
+      },
+      "motion/easing": {
+        "transition-colors": 5
+      }
+    },
+    "components/done-deliverable-dialog/commit-picker.tsx": {
+      "button/pill": {
+        "rounded": 1
+      },
+      "color/off-palette": {
+        "bg-neutral-50": 1,
+        "border-neutral-200": 3,
+        "focus-within:ring-neutral-900": 1,
+        "hover:bg-neutral-50": 1,
+        "hover:text-neutral-700": 2,
+        "hover:text-red-500": 1,
+        "placeholder:text-neutral-400": 1,
+        "text-neutral-400": 6,
+        "text-neutral-500": 4,
+        "text-neutral-600": 1,
+        "text-neutral-700": 2,
+        "text-neutral-800": 1
+      },
+      "motion/easing": {
+        "transition-colors": 2
+      },
+      "shadow/use-token": {
+        "shadow-lg": 1
+      }
+    },
+    "components/engagement-admin/agreement-editor.tsx": {
+      "a11y/icon-button-label": {
+        "<button type=\"button\" onClick={() => setChannels(channels.filter((_, idx) => idx !== i))} className=\"px-1 text-neutral-300 hover:text-neutral-700\">": 1,
+        "<button type=\"button\" onClick={() => setRights(rights.filter((_, idx) => idx !== i))} className=\"px-1 text-neutral-300 hover:text-neutral-700\">": 1
+      },
+      "button/variants": {
+        "variant=\"outline\"": 1
+      },
+      "color/off-palette": {
+        "hover:text-neutral-700": 2,
+        "hover:text-neutral-900": 2,
+        "text-neutral-300": 2,
+        "text-neutral-400": 2,
+        "text-neutral-500": 2,
+        "text-neutral-700": 1
+      }
+    },
+    "components/engagement-admin/availability-editor.tsx": {
+      "button/pill": {
+        "rounded": 1
+      },
+      "button/variants": {
+        "variant=\"outline\"": 2
+      },
+      "color/off-palette": {
+        "bg-neutral-900": 1,
+        "border-neutral-200": 3,
+        "focus:ring-neutral-400": 2,
+        "hover:bg-red-50": 1,
+        "hover:text-red-700": 1,
+        "text-red-600": 1
+      },
+      "focus/typed-input": {
+        "focus:ring-1 focus:ring-neutral-400": 2
+      },
+      "radius/use-token": {
+        "rounded": 2
+      }
+    },
+    "components/engagement-admin/change-order-manager.tsx": {
+      "a11y/icon-button-label": {
+        "<button type=\"button\" onClick={() => setItems(items.filter((_, idx) => idx !== i))} className=\"px-1 text-neutral-300 hover:text-neutral-700\">": 1
+      },
+      "button/variants": {
+        "variant=\"outline\"": 1
+      },
+      "color/off-palette": {
+        "bg-neutral-50": 1,
+        "border-neutral-200": 5,
+        "hover:text-neutral-700": 1,
+        "hover:text-neutral-900": 1,
+        "text-neutral-300": 1,
+        "text-neutral-400": 1,
+        "text-neutral-500": 2,
+        "text-neutral-700": 1,
+        "text-neutral-900": 2
+      },
+      "radius/use-token": {
+        "rounded": 4
+      }
+    },
+    "components/engagement-admin/delete-engagement-card.tsx": {
+      "button/variants": {
+        "variant=\"outline\"": 3
+      },
+      "color/off-palette": {
+        "hover:bg-red-50": 2,
+        "hover:text-red-700": 2,
+        "text-neutral-500": 1,
+        "text-neutral-600": 1,
+        "text-red-600": 2
+      }
+    },
+    "components/engagement-admin/deliverable-poster.tsx": {
+      "a11y/icon-button-label": {
+        "<button type=\"button\" onClick={() => remove(d.id)} disabled={isPending} className=\"text-neutral-300 hover:text-neutral-700\">": 1
+      },
+      "color/off-palette": {
+        "bg-neutral-50": 1,
+        "border-neutral-200": 1,
+        "hover:text-neutral-700": 1,
+        "text-neutral-300": 1,
+        "text-neutral-800": 1
+      }
+    },
+    "components/engagement-admin/engagement-settings-card.tsx": {
+      "button/variants": {
+        "variant=\"outline\"": 5
+      },
+      "color/off-palette": {
+        "bg-green-500": 1,
+        "border-neutral-100": 1,
+        "hover:bg-red-50": 2,
+        "hover:text-red-700": 2,
+        "text-neutral-500": 3,
+        "text-neutral-700": 2,
+        "text-red-600": 2
+      }
+    },
+    "components/engagement-admin/infra-editor.tsx": {
+      "a11y/icon-button-label": {
+        "<Button variant=\"outline\" size=\"sm\" onClick={add} disabled={isPending}>": 1,
+        "<button type=\"button\" onClick={() => remove(r.id)} disabled={isPending} className=\"text-neutral-300 hover:text-neutral-700\">": 1
+      },
+      "button/variants": {
+        "variant=\"outline\"": 1
+      },
+      "color/off-palette": {
+        "border-neutral-200": 3,
+        "hover:text-neutral-700": 1,
+        "text-amber-600": 1,
+        "text-neutral-300": 1,
+        "text-neutral-400": 1,
+        "text-neutral-500": 1,
+        "text-neutral-800": 1
+      },
+      "radius/use-token": {
+        "rounded": 3
+      }
+    },
+    "components/engagement/builder-basics-card.tsx": {
+      "button/pill": {
+        "rounded-md": 1
+      },
+      "color/off-palette": {
+        "bg-neutral-200": 1,
+        "border-neutral-100": 1,
+        "border-neutral-200": 5,
+        "hover:bg-neutral-50": 4,
+        "hover:text-neutral-900": 1,
+        "text-neutral-600": 4,
+        "text-neutral-700": 3,
+        "text-neutral-900": 2
+      },
+      "shadow/use-token": {
+        "shadow-sm": 1
+      }
+    },
+    "components/engagement/business-links-editor.tsx": {
+      "color/off-palette": {
+        "border-neutral-100": 1,
+        "text-neutral-400": 2,
+        "text-neutral-500": 1
+      }
+    },
+    "components/engagement/engagement.css": {
+      "color/off-palette": {
+        "background: linear-gradient(155deg, #c2603a, #9a4424)": 2,
+        "background: linear-gradient(155deg, oklch(32% 0.02 60), oklch(20% 0.012 60))": 1,
+        "background: linear-gradient(155deg, oklch(46% 0.03 250), oklch(32% 0.03 255))": 2,
+        "border: 1px solid color-mix(in srgb, #000 14%, transparent)": 1
+      },
+      "color/use-token": {
+        "background: linear-gradient(155deg, oklch(32% 0.02 60), oklch(20% 0.012 60))": 1
+      },
+      "radius/use-token": {
+        "border-radius: 10px": 1,
+        "border-radius: 14px": 1,
+        "border-radius: 16px": 1,
+        "border-radius: 999px": 4
+      },
+      "space/use-token": {
+        "gap: 10px": 2,
+        "gap: 13px": 1,
+        "gap: 14px": 1,
+        "gap: 18px": 2,
+        "gap: 20px": 1,
+        "gap: 6px": 3,
+        "gap: 7px": 1,
+        "gap: 8px": 3,
+        "margin-bottom: 16px": 1,
+        "margin-top: 13px": 1,
+        "margin-top: 22px": 1,
+        "margin-top: 2px": 2,
+        "margin-top: 5px": 1,
+        "padding: 0 12px 0 15px": 2,
+        "padding: 18px 20px 18px 18px": 2,
+        "padding: 22px": 2,
+        "padding: 3px 10px": 2
+      }
+    },
+    "components/feedback-dialog.tsx": {
+      "button/pill": {
+        "rounded-md": 1
+      },
+      "color/off-palette": {
+        "border-neutral-300": 1,
+        "hover:bg-neutral-50": 1,
+        "text-neutral-600": 1,
+        "text-neutral-700": 3,
+        "text-red-600": 1
+      },
+      "motion/easing": {
+        "transition-colors": 1
+      }
+    },
+    "components/github/repo-selector.tsx": {
+      "space/use-token": {
+        "marginTop: \"6px\"": 2
+      }
+    },
+    "components/granola/import-from-granola-dialog.tsx": {
+      "space/use-token": {
+        "marginBottom: 4": 1,
+        "padding: \"24px 0\"": 1
+      }
+    },
+    "components/inline-edit/inline-estimate.tsx": {
+      "button/pill": {
+        "rounded": 1
+      },
+      "color/off-palette": {
+        "border-neutral-900": 1,
+        "hover:bg-neutral-100": 1,
+        "text-neutral-400": 1,
+        "text-neutral-500": 1
+      },
+      "motion/easing": {
+        "transition-colors": 1
+      }
+    },
+    "components/inline-edit/inline-text.tsx": {
+      "button/pill": {
+        "rounded": 1
+      },
+      "color/off-palette": {
+        "border-neutral-900": 1,
+        "hover:bg-neutral-100": 1,
+        "text-neutral-400": 2
+      },
+      "motion/easing": {
+        "transition-colors": 1
+      }
+    },
+    "components/inline-edit/inline-textarea.tsx": {
+      "button/pill": {
+        "rounded": 1
+      },
+      "color/off-palette": {
+        "border-neutral-900": 1,
+        "hover:bg-neutral-100": 1,
+        "text-neutral-400": 2,
+        "text-neutral-600": 2
+      },
+      "motion/easing": {
+        "transition-colors": 1
+      }
+    },
+    "components/inline-edit/inline-toggle.tsx": {
+      "motion/easing": {
+        "transition-opacity": 1
+      }
+    },
+    "components/new-engagement-dialog.tsx": {
+      "button/variants": {
+        "variant=\"outline\"": 1
+      },
+      "color/off-palette": {
+        "text-neutral-500": 2,
+        "text-neutral-900": 1,
+        "text-red-600": 1
+      }
+    },
+    "components/operator-project-profile/branches-card.tsx": {
+      "space/use-token": {
+        "gap: 10": 2,
+        "gap: 4": 1,
+        "gap: 5": 1,
+        "marginBottom: 3": 1,
+        "marginTop: 10": 2,
+        "marginTop: 2": 1,
+        "padding: \"10px 14px\"": 2,
+        "padding: \"1px 7px\"": 1,
+        "padding: \"2px 8px\"": 2
+      }
+    },
+    "components/operator-project-profile/commits-card.tsx": {
+      "radius/use-token": {
+        "borderRadius: 2": 1,
+        "borderRadius: 4": 2
+      },
+      "space/use-token": {
+        "gap: 10": 1,
+        "gap: 12": 2,
+        "gap: 14": 1,
+        "gap: 3": 1,
+        "gap: 8": 1,
+        "marginBottom: 18": 1,
+        "marginBottom: 6": 1,
+        "marginLeft: 8": 1,
+        "marginTop: 2": 1,
+        "marginTop: 4": 2,
+        "padding: \"0 0 10px\"": 1,
+        "padding: \"2px 8px\"": 2,
+        "padding: \"8px 0\"": 1,
+        "paddingLeft: 18": 1
+      }
+    },
+    "components/operator-project-profile/empty-states.tsx": {
+      "space/use-token": {
+        "margin: \"0 0 12px\"": 1,
+        "margin: \"0 0 8px\"": 1
+      }
+    },
+    "components/operator-project-profile/overview-card.tsx": {
+      "radius/use-token": {
+        "borderRadius: 4": 3
+      },
+      "space/use-token": {
+        "gap: \"10px 24px\"": 2,
+        "gap: 10": 2,
+        "gap: 12": 1,
+        "gap: 14": 1,
+        "gap: 40": 1,
+        "gap: 6": 1,
+        "gap: 7": 1,
+        "margin: \"0 0 28px\"": 1,
+        "marginBottom: 10": 1,
+        "marginBottom: 12": 1,
+        "marginBottom: 22": 2,
+        "marginBottom: 26": 1,
+        "marginTop: 4": 1,
+        "padding: \"0 22px\"": 1,
+        "padding: \"18px 0\"": 1,
+        "padding: \"30px 36px 28px\"": 6,
+        "paddingLeft: 18": 1,
+        "paddingTop: 18": 1
+      }
+    },
+    "components/operator-project-profile/project-header.tsx": {
+      "space/use-token": {
+        "gap: 10": 1,
+        "gap: 32": 1,
+        "gap: 6": 1,
+        "gap: 8": 1,
+        "margin: \"10px 0 18px\"": 2,
+        "marginBottom: 10": 2,
+        "marginBottom: 8": 1
+      }
+    },
+    "components/operator-project-profile/readme-card.tsx": {
+      "space/use-token": {
+        "gap: 6": 1,
+        "paddingRight: 8": 1
+      }
+    },
+    "components/operator-project-profile/structure-card.tsx": {
+      "space/use-token": {
+        "gap: 10": 1,
+        "gap: 24": 1,
+        "padding: \"7px 10px\"": 2
+      }
+    },
+    "components/operator-project-profile/tech-stack-card.tsx": {
+      "radius/use-token": {
+        "borderRadius: 4": 1
+      },
+      "space/use-token": {
+        "gap: \"4px 14px\"": 2,
+        "gap: 14": 1,
+        "gap: 3": 2,
+        "gap: 6": 4,
+        "gap: 8": 1,
+        "marginBottom: 10": 1,
+        "marginBottom: 12": 1,
+        "marginBottom: 18": 1,
+        "marginBottom: 20": 2,
+        "marginBottom: 28": 1,
+        "padding: \"14px 16px\"": 2,
+        "padding: \"2px 6px\"": 2,
+        "padding: \"3px 9px 3px 5px\"": 3,
+        "padding: 3": 1
+      }
+    },
+    "components/operator-task-list.tsx": {
+      "space/use-token": {
+        "marginTop: 10": 1,
+        "padding: \"0 10px\"": 1
+      }
+    },
+    "components/page-skeleton.tsx": {
+      "space/use-token": {
+        "gap: 10": 1,
+        "gap: 14": 1,
+        "gap: 20": 1
+      }
+    },
+    "components/plain-english-toggle.tsx": {
+      "color/off-palette": {
+        "bg-neutral-300": 1,
+        "bg-violet-50": 1,
+        "bg-violet-500": 1,
+        "border-neutral-200": 1,
+        "border-violet-200": 1,
+        "hover:bg-neutral-50": 1,
+        "hover:bg-violet-100": 1,
+        "text-neutral-600": 1,
+        "text-violet-700": 1
+      },
+      "motion/easing": {
+        "transition-colors": 2,
+        "transition-transform": 1
+      },
+      "shadow/use-token": {
+        "shadow": 1
+      }
+    },
+    "components/prd/dashboard/prd-dashboard.css": {
+      "color/off-palette": {
+        "background: oklch(22% 0.012 60)": 1
+      },
+      "motion/easing": {
+        "animation: lookup-spin 0.7s linear infinite": 2,
+        "transition: all var(--duration-fast)": 6,
+        "transition: background var(--duration-fast), box-shadow var(--duration-fast)": 1
+      },
+      "motion/reduced-motion": {
+        "animation: lookup-spin 0.7s linear infinite": 1
+      },
+      "radius/use-token": {
+        "border-radius: 5px": 4,
+        "border-radius: 6px": 4
+      },
+      "space/use-token": {
+        "gap: 10px": 6,
+        "gap: 12px": 5,
+        "gap: 14px": 2,
+        "gap: 16px": 1,
+        "gap: 20px": 1,
+        "gap: 48px": 1,
+        "gap: 4px": 1,
+        "gap: 5px": 2,
+        "gap: 6px": 4,
+        "gap: 8px": 5,
+        "gap: 9px": 1,
+        "margin-bottom: 10px": 1,
+        "margin-bottom: 14px": 2,
+        "margin-bottom: 16px": 1,
+        "margin-bottom: 4px": 1,
+        "margin-bottom: 6px": 1,
+        "margin-left: 40px": 1,
+        "margin-top: 18px": 1,
+        "margin-top: 2px": 2,
+        "margin-top: 3px": 1,
+        "margin-top: 6px": 5,
+        "margin-top: 8px": 1,
+        "margin: 14px 0 6px": 2,
+        "margin: 16px 0 4px": 2,
+        "margin: 3px 0": 1,
+        "margin: 4px 0 0": 1,
+        "padding-right: 4px": 1,
+        "padding: 0 12px 0 0": 1,
+        "padding: 10px 12px": 2,
+        "padding: 10px 14px": 2,
+        "padding: 11px 0": 1,
+        "padding: 12px 14px": 6,
+        "padding: 12px 14px 14px": 2,
+        "padding: 2px": 1,
+        "padding: 2px 0 12px": 2,
+        "padding: 2px 6px": 4,
+        "padding: 2px 8px": 2,
+        "padding: 2px 9px": 4,
+        "padding: 3px": 1,
+        "padding: 3px 10px": 2,
+        "padding: 3px 9px": 2,
+        "padding: 40px 24px 64px": 3,
+        "padding: 4px 0 64px": 2,
+        "padding: 4px 6px": 2,
+        "padding: 5px 8px": 2,
+        "padding: 6px 10px": 2,
+        "padding: 6px 16px": 2,
+        "padding: 8px 12px": 2,
+        "padding: 8px 14px": 2,
+        "padding: 9px 11px": 2,
+        "scroll-margin-top: 96px": 1
+      }
+    },
+    "components/prd/dashboard/prd-editor.css": {
+      "space/use-token": {
+        "gap: 10px": 2,
+        "gap: 4px": 1,
+        "gap: 6px": 1,
+        "margin-top: 6px": 1,
+        "padding: 0 0 64px": 1,
+        "padding: 2px var(--spacing-md)": 1,
+        "padding: 4px 10px": 2,
+        "padding: 6px var(--spacing-md)": 1
+      }
+    },
+    "components/prd/dashboard/refine-section-dialog.tsx": {
+      "button/pill": {
+        "rounded-md": 1
+      },
+      "button/variants": {
+        "variant=\"outline\"": 3
+      },
+      "color/off-palette": {
+        "border-neutral-200": 2,
+        "hover:bg-neutral-50": 1,
+        "hover:border-neutral-300": 1,
+        "text-neutral-400": 5,
+        "text-neutral-500": 4,
+        "text-neutral-700": 5
+      },
+      "motion/easing": {
+        "transition": 1
+      }
+    },
+    "components/prd/prd-document.css": {
+      "motion/easing": {
+        "transition: background 0.15s ease, transform 0.15s ease": 1
+      },
+      "radius/use-token": {
+        "border-radius: 5px": 1
+      },
+      "space/use-token": {
+        "gap: 10px": 3,
+        "gap: 12px": 2,
+        "gap: 14px": 2,
+        "gap: 16px": 2,
+        "gap: 20px": 1,
+        "gap: 28px": 1,
+        "gap: 6px": 1,
+        "gap: 7px": 1,
+        "gap: 8px": 2,
+        "gap: 9px": 2,
+        "margin-bottom: 14px": 1,
+        "margin-bottom: 22px": 1,
+        "margin-top: 16px": 1,
+        "margin-top: 18px": 3,
+        "margin-top: 26px": 1,
+        "margin-top: 2px": 1,
+        "margin-top: 3px": 1,
+        "margin-top: 4px": 1,
+        "margin-top: 6px": 4,
+        "margin-top: 8px": 2,
+        "margin: 0 0 8px": 1,
+        "margin: 3px 0": 1,
+        "padding-left: 18px": 1,
+        "padding-left: 20px": 1,
+        "padding-left: 26px": 1,
+        "padding: 10px 12px": 2,
+        "padding: 11px 22px": 2,
+        "padding: 16px 18px 18px": 2,
+        "padding: 26px 22px": 2,
+        "padding: 28px 32px": 2,
+        "padding: 2px": 1,
+        "padding: 2px 0 16px": 2,
+        "padding: 2px 7px": 2,
+        "padding: 2px 8px": 2,
+        "padding: 38px 40px": 2,
+        "padding: 40px 16px 64px": 3,
+        "padding: 8px 12px": 2,
+        "padding: 9px 16px": 2
+      }
+    },
+    "components/project-profile/ai-overview-card.tsx": {
+      "color/off-palette": {
+        "bg-amber-50": 1,
+        "bg-neutral-100": 5,
+        "border-amber-200": 1,
+        "text-amber-800": 1,
+        "text-neutral-400": 6,
+        "text-neutral-700": 2
+      },
+      "radius/use-token": {
+        "rounded": 5
+      }
+    },
+    "components/project-profile/branches-tree.tsx": {
+      "color/off-palette": {
+        "bg-neutral-100": 5,
+        "hover:text-neutral-900": 1,
+        "text-neutral-300": 1,
+        "text-neutral-400": 10,
+        "text-neutral-500": 1,
+        "text-neutral-600": 1,
+        "text-neutral-800": 1
+      },
+      "radius/use-token": {
+        "rounded": 5
+      }
+    },
+    "components/project-profile/empty-states.tsx": {
+      "color/off-palette": {
+        "bg-neutral-100": 1,
+        "bg-neutral-900": 1,
+        "bg-red-50": 1,
+        "border-neutral-200": 1,
+        "hover:bg-neutral-800": 1,
+        "hover:border-neutral-300": 1,
+        "hover:text-neutral-900": 1,
+        "text-neutral-500": 3,
+        "text-neutral-700": 1,
+        "text-neutral-900": 2,
+        "text-red-600": 1
+      }
+    },
+    "components/project-profile/features-list.tsx": {
+      "color/off-palette": {
+        "text-green-600": 1,
+        "text-neutral-400": 1,
+        "text-neutral-700": 1
+      }
+    },
+    "components/project-profile/file-tree-snapshot.tsx": {
+      "color/off-palette": {
+        "hover:bg-neutral-50": 1,
+        "text-neutral-400": 3,
+        "text-neutral-700": 1,
+        "text-sky-500": 1
+      },
+      "radius/use-token": {
+        "rounded": 1
+      }
+    },
+    "components/project-profile/languages-bar.tsx": {
+      "color/off-palette": {
+        "bg-neutral-100": 1,
+        "text-neutral-400": 5,
+        "text-neutral-700": 1
+      }
+    },
+    "components/project-profile/profile-header.tsx": {
+      "color/off-palette": {
+        "border-neutral-200": 2,
+        "hover:border-neutral-300": 2,
+        "hover:text-neutral-900": 2,
+        "text-neutral-400": 1,
+        "text-neutral-600": 1,
+        "text-neutral-700": 2,
+        "text-neutral-900": 1
+      }
+    },
+    "components/project-profile/readme-preview.tsx": {
+      "color/off-palette": {
+        "bg-neutral-50": 1,
+        "hover:text-neutral-900": 1,
+        "text-neutral-400": 2,
+        "text-neutral-500": 1,
+        "text-neutral-700": 1
+      }
+    },
+    "components/project-profile/recent-commits-list.tsx": {
+      "color/off-palette": {
+        "hover:text-neutral-900": 1,
+        "text-neutral-400": 3,
+        "text-neutral-500": 1,
+        "text-neutral-800": 1
+      }
+    },
+    "components/project-profile/refresh-button.tsx": {
+      "button/pill": {
+        "rounded-md": 1
+      },
+      "color/off-palette": {
+        "border-neutral-200": 1,
+        "hover:border-neutral-300": 1,
+        "hover:text-neutral-900": 1,
+        "text-neutral-700": 1
+      }
+    },
+    "components/project-profile/services-list.tsx": {
+      "color/off-palette": {
+        "bg-neutral-100": 3,
+        "border-neutral-200": 1,
+        "text-neutral-400": 3,
+        "text-neutral-500": 1,
+        "text-neutral-800": 1
+      }
+    },
+    "components/quote/dashboard/quote-rail.tsx": {
+      "button/pill": {
+        "rounded-md": 1
+      },
+      "color/off-palette": {
+        "border-neutral-200": 1,
+        "hover:border-neutral-300": 1,
+        "hover:text-neutral-800": 1,
+        "text-neutral-500": 1
+      },
+      "motion/easing": {
+        "transition": 1
+      }
+    },
+    "components/quote/dashboard/refine-section-dialog.tsx": {
+      "button/pill": {
+        "rounded-md": 1
+      },
+      "button/variants": {
+        "variant=\"outline\"": 3
+      },
+      "color/off-palette": {
+        "border-neutral-200": 2,
+        "hover:bg-neutral-50": 1,
+        "hover:border-neutral-300": 1,
+        "text-neutral-400": 5,
+        "text-neutral-500": 4,
+        "text-neutral-700": 6
+      },
+      "motion/easing": {
+        "transition": 1
+      }
+    },
+    "components/quote/quote-wizard.tsx": {
+      "button/variants": {
+        "variant=\"outline\"": 2
+      },
+      "color/off-palette": {
+        "accent-neutral-700": 2,
+        "bg-neutral-50": 3,
+        "border-neutral-100": 3,
+        "border-neutral-200": 9,
+        "border-neutral-300": 1,
+        "border-neutral-700": 2,
+        "focus:border-neutral-400": 1,
+        "focus:ring-neutral-400": 2,
+        "hover:border-neutral-300": 5,
+        "hover:text-neutral-700": 1,
+        "hover:text-neutral-900": 1,
+        "placeholder:text-neutral-400": 1,
+        "text-neutral-400": 5,
+        "text-neutral-500": 12,
+        "text-neutral-600": 1,
+        "text-neutral-700": 2,
+        "text-neutral-800": 4,
+        "text-neutral-900": 9
+      },
+      "focus/typed-input": {
+        "focus:ring-1 focus:ring-neutral-400": 2
+      },
+      "motion/easing": {
+        "transition": 6
+      },
+      "radius/use-token": {
+        "rounded": 3
+      }
+    },
+    "components/quote/quote.css": {
+      "color/off-palette": {
+        "background: oklch(28% 0.03 250)": 1
+      },
+      "radius/use-token": {
+        "border-radius: 10px": 1,
+        "border-radius: 6px": 3,
+        "border-radius: 7px": 1
+      },
+      "space/use-token": {
+        "gap: 10px": 5,
+        "gap: 10px 20px": 2,
+        "gap: 12px": 2,
+        "gap: 16px": 2,
+        "gap: 2px": 4,
+        "gap: 4px": 1,
+        "gap: 6px": 1,
+        "gap: 7px": 1,
+        "gap: 8px": 3,
+        "margin-bottom: 16px": 1,
+        "margin-bottom: 2px": 1,
+        "margin-bottom: 4px": 1,
+        "margin-top: 12px": 2,
+        "margin-top: 18px": 1,
+        "margin-top: 2px": 3,
+        "margin-top: 6px": 1,
+        "margin-top: 8px": 1,
+        "padding-top: 14px": 1,
+        "padding: 12px 14px": 2,
+        "padding: 12px 16px": 2,
+        "padding: 16px 20px": 2,
+        "padding: 1px 6px": 1,
+        "padding: 2px 6px": 6,
+        "padding: 2px 8px": 2,
+        "padding: 4px 12px": 2,
+        "padding: 5px 0": 1,
+        "padding: 6px 0": 2,
+        "padding: 7px 0": 1,
+        "padding: 8px 10px": 4
+      },
+      "token/unknown": {
+        "background: var(--muted, #f8fafc)": 1,
+        "border-color: var(--ring, #94a3b8)": 3
+      }
+    },
+    "components/repo-page/overview-section.tsx": {
+      "radius/use-token": {
+        "borderRadius: 5": 1
+      }
+    },
+    "components/request-changes-dialog.tsx": {
+      "color/off-palette": {
+        "border-neutral-200": 1,
+        "focus:ring-neutral-900": 1,
+        "placeholder:text-neutral-400": 1,
+        "text-neutral-500": 1,
+        "text-neutral-700": 1
+      },
+      "focus/typed-input": {
+        "focus:ring-2 focus:ring-neutral-900 focus:ring-offset-1": 1
+      }
+    },
+    "components/role-switcher.tsx": {
+      "button/pill": {
+        "rounded": 1
+      },
+      "color/off-palette": {
+        "bg-amber-50": 1,
+        "border-amber-200": 1,
+        "hover:text-amber-900": 1,
+        "text-amber-700": 1,
+        "text-neutral-900": 1
+      },
+      "motion/easing": {
+        "transition-colors": 1
+      },
+      "shadow/use-token": {
+        "shadow-sm": 1
+      }
+    },
+    "components/settings/account-editor.tsx": {
+      "space/use-token": {
+        "padding: \"10px 14px\"": 2
+      }
+    },
+    "components/settings/notification-preferences-editor.tsx": {
+      "color/off-palette": {
+        "divide-neutral-100": 1,
+        "text-neutral-500": 1,
+        "text-neutral-900": 1
+      }
+    },
+    "components/settings/profile-editor.tsx": {
+      "button/pill": {
+        "rounded-md": 1
+      },
+      "color/off-palette": {
+        "bg-neutral-900": 1,
+        "border-neutral-200": 1,
+        "focus:border-neutral-400": 1,
+        "hover:bg-neutral-700": 1,
+        "text-neutral-700": 1,
+        "text-neutral-900": 1
+      },
+      "motion/easing": {
+        "transition-colors": 1
+      }
+    },
+    "components/settings/security-editor.tsx": {
+      "space/use-token": {
+        "marginTop: \"12px\"": 1,
+        "marginTop: \"16px\"": 1,
+        "marginTop: \"8px\"": 2
+      }
+    },
+    "components/share-link/share-link-error.tsx": {
+      "color/off-palette": {
+        "bg-neutral-50": 1,
+        "text-neutral-500": 2,
+        "text-neutral-700": 1
+      }
+    },
+    "components/task-attachments.tsx": {
+      "a11y/icon-button-label": {
+        "<button onClick={closeAdd} className=\"ml-auto rounded p-1 text-neutral-400 hover:text-neutral-700 transition-colors\" >": 1
+      },
+      "button/pill": {
+        "rounded": 6
+      },
+      "button/size": {
+        "h-6": 4
+      },
+      "color/off-palette": {
+        "bg-neutral-50": 3,
+        "border-neutral-200": 6,
+        "focus:border-neutral-400": 3,
+        "hover:bg-neutral-200": 3,
+        "hover:text-neutral-700": 3,
+        "hover:text-red-500": 1,
+        "text-neutral-400": 10,
+        "text-neutral-600": 3,
+        "text-neutral-700": 2,
+        "text-neutral-900": 2
+      },
+      "motion/easing": {
+        "transition-colors": 7
+      },
+      "radius/use-token": {
+        "rounded": 4
+      }
+    },
+    "components/task-board.tsx": {
+      "space/use-token": {
+        "marginBottom: 10": 1
+      }
+    },
+    "components/task-detail-sheet.tsx": {
+      "color/off-palette": {
+        "text-violet-500": 1
+      }
+    },
+    "components/task-subtasks.tsx": {
+      "color/off-palette": {
+        "border-neutral-300": 2,
+        "focus:border-neutral-900": 2,
+        "placeholder:text-neutral-400": 1,
+        "text-neutral-900": 2
+      },
+      "radius/use-token": {
+        "rounded": 2
+      }
+    },
+    "components/ui/badge.tsx": {
+      "color/off-palette": {
+        "bg-amber-50": 3,
+        "bg-blue-50": 1,
+        "bg-green-50": 3,
+        "bg-indigo-50": 1,
+        "bg-neutral-100": 1,
+        "bg-neutral-900": 1,
+        "bg-red-100": 1,
+        "bg-red-50": 2,
+        "bg-sky-50": 2,
+        "bg-violet-50": 1,
+        "border-neutral-300": 1,
+        "text-amber-700": 3,
+        "text-blue-700": 1,
+        "text-green-700": 3,
+        "text-indigo-700": 1,
+        "text-neutral-700": 2,
+        "text-red-700": 2,
+        "text-red-800": 1,
+        "text-sky-700": 2,
+        "text-violet-700": 1
+      }
+    },
+    "components/ui/button.tsx": {
+      "button/pill": {
+        "rounded-md": 1
+      },
+      "button/size": {
+        "h-11": 1,
+        "h-7": 1,
+        "h-9": 2
+      },
+      "button/variants": {
+        "buttonVariants.variant.default": 1,
+        "buttonVariants.variant.outline": 1
+      },
+      "color/off-palette": {
+        "bg-neutral-100": 1,
+        "bg-neutral-900": 1,
+        "bg-red-600": 1,
+        "border-neutral-300": 1,
+        "hover:bg-neutral-100": 1,
+        "hover:bg-neutral-200": 1,
+        "hover:bg-neutral-50": 1,
+        "hover:bg-neutral-700": 1,
+        "hover:bg-red-700": 1,
+        "text-neutral-700": 1,
+        "text-neutral-900": 2
+      },
+      "motion/easing": {
+        "transition-colors": 1
+      }
+    },
+    "components/ui/card.tsx": {
+      "color/off-palette": {
+        "border-neutral-200": 1,
+        "text-neutral-900": 1
+      },
+      "shadow/use-token": {
+        "shadow-sm": 1
+      }
+    },
+    "components/ui/confirm-dialog.tsx": {
+      "button/pill": {
+        "rounded-[10px]": 4
+      },
+      "button/size": {
+        "h-9": 4
+      },
+      "motion/easing": {
+        "transition-[filter,box-shadow]": 2,
+        "transition-colors": 2,
+        "transition-shadow": 2
+      },
+      "radius/use-token": {
+        "rounded-[10px]": 2
+      },
+      "shadow/use-token": {
+        "shadow-sm": 2
+      }
+    },
+    "components/ui/context-menu.css": {
+      "motion/reduced-motion": {
+        "animation: ctx-pop 140ms var(--ease-out-smooth)": 1
+      },
+      "space/use-token": {
+        "gap: 10px": 1,
+        "margin: 5px 6px": 2,
+        "padding: 6px": 1,
+        "padding: 8px 10px": 2
+      }
+    },
+    "components/ui/dialog.tsx": {
+      "color/off-palette": {
+        "bg-black/40": 1,
+        "border-neutral-100": 2,
+        "focus:ring-neutral-400": 1,
+        "text-neutral-500": 1,
+        "text-neutral-900": 1
+      },
+      "motion/easing": {
+        "transition-opacity": 1
+      },
+      "shadow/use-token": {
+        "shadow-xl": 1
+      }
+    },
+    "components/ui/input.tsx": {
+      "color/off-palette": {
+        "border-neutral-300": 1,
+        "focus:ring-neutral-900": 1,
+        "placeholder:text-neutral-400": 1,
+        "text-neutral-900": 1
+      },
+      "focus/typed-input": {
+        "focus:ring-2 focus:ring-neutral-900 focus:ring-offset-1": 1
+      },
+      "motion/easing": {
+        "transition-colors": 1
+      },
+      "shadow/use-token": {
+        "shadow-sm": 1
+      }
+    },
+    "components/ui/select.tsx": {
+      "color/off-palette": {
+        "border-neutral-300": 1,
+        "focus:ring-neutral-900": 1,
+        "text-neutral-900": 1
+      },
+      "shadow/use-token": {
+        "shadow-sm": 1
+      }
+    },
+    "components/ui/sheet.tsx": {
+      "color/off-palette": {
+        "bg-black/40": 1,
+        "border-neutral-100": 1,
+        "focus:ring-neutral-400": 1,
+        "text-black": 1,
+        "text-neutral-500": 1,
+        "text-neutral-900": 1
+      },
+      "motion/easing": {
+        "transition-opacity": 1
+      },
+      "shadow/use-token": {
+        "shadow-lg": 1
+      }
+    },
+    "components/ui/star-rating.tsx": {
+      "button/pill": {
+        "rounded": 1
+      },
+      "color/off-palette": {
+        "focus-visible:ring-neutral-900": 1,
+        "hover:text-neutral-400": 1,
+        "text-neutral-300": 1
+      },
+      "motion/easing": {
+        "transition-colors": 1
+      }
+    },
+    "components/ui/switch.tsx": {
+      "button/size": {
+        "h-[22px]": 1
+      },
+      "motion/easing": {
+        "transition-colors": 1,
+        "transition-transform": 1
+      },
+      "shadow/use-token": {
+        "shadow-sm": 1
+      }
+    },
+    "components/ui/textarea.tsx": {
+      "color/off-palette": {
+        "border-neutral-300": 1,
+        "focus:ring-neutral-900": 1,
+        "placeholder:text-neutral-400": 1,
+        "text-neutral-900": 1
+      },
+      "focus/typed-input": {
+        "focus:ring-2 focus:ring-neutral-900 focus:ring-offset-1": 1
+      },
+      "shadow/use-token": {
+        "shadow-sm": 1
+      }
+    }
+  }
+}

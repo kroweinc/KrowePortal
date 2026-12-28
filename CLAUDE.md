@@ -28,3 +28,4 @@ Project-scoped guidance for this repo. The workspace-wide `~/CLAUDE.md` still ap
 2. Match the existing token/class conventions already in `app/globals.css` and `components/` rather than inventing new ones.
 3. If a design need isn't covered by a token or component, **add the token to `app/globals.css` and document it in `DESIGN.md`** — don't one-off a literal value. `DESIGN.md` and `app/globals.css` must stay in sync; when they drift, `DESIGN.md` is the intent and code should be reconciled toward it.
 4. Flag any request that would violate this law instead of silently implementing it.
+5. Before finishing UI work, run `npm run design:check` (or `npm run design:check -- --changed`). It fails on any *new* violation of this law. Fix it, or mark a real exception with `design-qa-ignore <rule>: <reason>`. Never re-baseline to hide a new violation. See DESIGN.md → Automated Design Checks.

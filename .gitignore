@@ -16,3 +16,6 @@ next-env.d.ts
 
 # Local screenshot capture output (regenerate via scripts/capture-screens.mjs)
 capture/
+
+# Design QA reports (regenerate via npm run design:report / design:parity)
+design-qa/out/
